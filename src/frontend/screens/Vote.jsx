@@ -41,9 +41,9 @@ export default function Vote() {
 
   const voted = Boolean(proposal.votes[memberId])
 
-  function cast(value) {
+  async function cast(value) {
     try {
-      vote(code, memberId, value, reason)
+      await vote(code, memberId, value, reason)
     } catch (err) {
       setError(err.message)
     }

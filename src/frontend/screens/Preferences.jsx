@@ -30,6 +30,8 @@ function PreferencesForm({ code, group, memberId, member }) {
   const [cuisines, setCuisines] = useState(member.cuisines || [])
   const [dietary, setDietary] = useState(member.dietary || [])
   const [budget, setBudget] = useState(member.budget || 20)
+  const [error, setError] = useState('')
+  const [saving, setSaving] = useState(false)
 
   function toggleCuisine(value) {
     setCuisines(current =>
@@ -49,14 +51,19 @@ function PreferencesForm({ code, group, memberId, member }) {
     )
   }
 
-  function submit() {
-    savePreferences(code, memberId, {
-      cuisines,
-      dietary,
-      budget
-    })
-
-    nav(`/g/${code}/lobby`)
+  async function submit() {
+    setSaving(true)
+    try {
+      await savePreferences(code, memberId, {
+        cuisines,
+        dietary,
+        budget
+      })
+      nav(`/g/${code}/lobby`)
+    } catch (err) {
+      setError(err.message)
+      setSaving(false)
+    }
   }
 
   return (
@@ -119,8 +126,10 @@ function PreferencesForm({ code, group, memberId, member }) {
           />
         </section>
 
-        <button className="btn" onClick={submit}>
-          Save Preferences
+        {error && <p className="error">{error}</p>}
+
+        <button className="btn" onClick={submit} disabled={saving}>
+          {saving ? 'Saving…' : 'Save Preferences'}
         </button>
       </div>
     </>

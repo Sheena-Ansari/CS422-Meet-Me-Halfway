@@ -27,9 +27,9 @@ export default function Compare() {
     .filter(Boolean)
     .map(r => evaluate(group, r))
 
-  function submit(id) {
+  async function submit(id) {
     try {
-      propose(code, memberId, id)
+      await propose(code, memberId, id)
     } catch (err) {
       setError(err.message)
     }

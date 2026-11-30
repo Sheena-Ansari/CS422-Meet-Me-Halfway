@@ -40,9 +40,9 @@ export default function Results() {
 
   const results = getResults(group, restaurants, sort)
 
-  function toggle(id) {
+  async function toggle(id) {
     try {
-      toggleShortlist(code, id)
+      await toggleShortlist(code, id)
       setError('')
     } catch (err) {
       setError(err.message)

@@ -9,7 +9,7 @@ import Header from '../components/Header'
 import MemberAvatar from '../components/MemberAvatar'
 import PageState from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
-import { startBrowsing } from '../../backend/db'
+import { startBrowsing, inviteLink } from '../../backend/db'
 import { groupBudget } from '../../backend/matching'
 
 export default function Lobby() {
@@ -17,6 +17,7 @@ export default function Lobby() {
   const nav = useNavigate()
   const { group, memberId } = useGroup(code)
   const [error, setError] = useState('')
+  const [copied, setCopied] = useState(false)
 
   if (!group) {
     return <PageState message="Loading group..." />
@@ -27,9 +28,32 @@ export default function Lobby() {
   const isHost = memberId === group.hostId
   const allReady = ready === members.length
 
-  function findRestaurants() {
+  // Copy works everywhere. Share opens the phone's share sheet (Messages, WhatsApp...) where supported.
+  async function copyInvite() {
     try {
-      startBrowsing(code, memberId)
+      await navigator.clipboard.writeText(inviteLink(code))
+      setCopied(true)
+      setTimeout(() => setCopied(false), 2000)
+    } catch {
+      setError('Could not copy. Press and hold the link to copy it.')
+    }
+  }
+
+  async function shareInvite() {
+    try {
+      await navigator.share({
+        title: 'Meet Me Halfway',
+        text: `Join my Meet Me Halfway group "${group.name}" (code ${code})`,
+        url: inviteLink(code),
+      })
+    } catch {
+      // the person closed the share menu: nothing to do
+    }
+  }
+
+  async function findRestaurants() {
+    try {
+      await startBrowsing(code, memberId)
       nav(`/g/${code}/results`)
     } catch (err) {
       setError(err.message)
@@ -62,6 +86,15 @@ export default function Lobby() {
 
         <p><strong>Group Code</strong></p>
         <h2>{code}</h2>
+        <p className="muted" style={{ wordBreak: 'break-all' }}>{inviteLink(code)}</p>
+        <button className="btn secondary" onClick={copyInvite}>
+          {copied ? 'Link copied ✓' : 'Copy invite link'}
+        </button>
+        {navigator.share && (
+          <button className="btn secondary" onClick={shareInvite} style={{ marginTop: 8 }}>
+            Share…
+          </button>
+        )}
       </div>
 
       <h3>Members' Preferences</h3>

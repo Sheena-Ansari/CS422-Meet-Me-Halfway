@@ -4,22 +4,23 @@
 // }
 
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import Header from '../components/Header'
 import { joinGroup } from '../../backend/db'
 
 export default function JoinGroup() {
   const nav = useNavigate()
-  const [code, setCode] = useState('')
+  const params = useParams() // /join/K7P2QX (invite link) fills in the code
+  const [code, setCode] = useState((params.code || '').toUpperCase())
   const [name, setName] = useState('')
   const [error, setError] = useState('')
 
-  function submit(e) {
+  async function submit(e) {
     e.preventDefault()
 
     try {
       const groupCode = code.trim().toUpperCase()
-      joinGroup(groupCode, name.trim())
+      await joinGroup(groupCode, name.trim())
       nav(`/g/${groupCode}/prefs`)
     } catch (err) {
       setError(err.message)
