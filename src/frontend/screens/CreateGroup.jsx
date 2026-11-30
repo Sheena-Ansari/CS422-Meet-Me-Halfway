@@ -16,11 +16,11 @@ export default function CreateGroup() {
   const [start, setStart] = useState(0)
   const [error, setError] = useState('')
 
-  function submit(e) {
+  async function submit(e) {
     e.preventDefault()
 
     try {
-      const result = createGroup(
+      const result = await createGroup(
         name.trim(),
         START_LOCATIONS[start],
         host.trim()

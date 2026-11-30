@@ -1,28 +1,22 @@
-// Group storage + live sync between browser tabs. Owner: Abhijith.
+// Group actions: create, join, preferences, shortlist, propose, vote. Owner: Abhijith.
 // Spec: docs/BUILD_PLAN.md → "The group record" and "Functions in db.js".
 //
-// How it works:
-//   - Each group is saved as JSON in localStorage under  mmh:group:<CODE>
-//   - Each tab's own member ID is saved in sessionStorage under  mmh:me:<CODE>
-//     (sessionStorage is per tab, so every tab is a different person)
-//   - Other tabs hear changes through the browser's "storage" event.
-//     The tab that made the change notifies its own listeners directly.
+// Group records are saved through store.js (Firebase across phones, or localStorage in one browser).
+// Each person's own member ID is remembered on their device (see "who am I" below).
 //
-// Screens only ever call these functions, never localStorage directly.
-// Later (User Study 2) only this file changes to use Firebase.
+// Every action is async: screens call it with `await` inside try/catch.
+// When an action is not allowed, it throws an Error with a friendly message for the screen to show.
 
 import { STATUS, BUDGET, MAX_GROUP_SIZE } from './constants.js'
+import { store } from './store.js'
+
+export const storageMode = store.mode // 'firebase' or 'local'
 
 const CODE_CHARS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789' // no 0/O or 1/I
-const groupKey = (code) => `mmh:group:${code}`
-const meKey = (code) => `mmh:me:${code}`
-
-// Listeners in THIS tab, per group code: code -> Set of callbacks
-const listeners = new Map()
 
 // ---------- small helpers ----------
 
-function normalizeCode(code) {
+export function normalizeCode(code) {
   return String(code || '').trim().toUpperCase()
 }
 
@@ -36,52 +30,74 @@ function randomMemberId() {
   return 'm_' + Math.random().toString(36).slice(2, 8)
 }
 
-function read(code) {
+function newMember(name) {
+  return { name: name.trim(), cuisines: [], dietary: [], budget: BUDGET.default, ready: false }
+}
+
+// ---------- who am I (per device / per tab) ----------
+// sessionStorage = this tab only, so several tabs on one laptop can be different people (testing).
+// localStorage   = this browser, so on a phone you stay in the group after closing and reopening the tab.
+
+const meKey = (code) => `mmh:me:${code}`
+
+function rememberMe(code, memberId) {
+  try { sessionStorage.setItem(meKey(code), memberId) } catch { /* ignore */ }
+  try { localStorage.setItem(meKey(code), memberId) } catch { /* ignore */ }
+}
+
+/** This tab's member ID for the group, or null. */
+export function getMyMemberId(code) {
+  const c = normalizeCode(code)
   try {
-    const raw = localStorage.getItem(groupKey(code))
-    return raw ? JSON.parse(raw) : null
+    return sessionStorage.getItem(meKey(c)) || localStorage.getItem(meKey(c))
   } catch {
     return null
   }
 }
 
-function notify(code, group) {
-  const set = listeners.get(code)
-  if (set) set.forEach((cb) => cb(group))
-}
-
-function write(group) {
-  group.updatedAt = Date.now()
-  localStorage.setItem(groupKey(group.code), JSON.stringify(group))
-  notify(group.code, group) // other tabs get the "storage" event automatically
-}
-
-// Read → change → save. Throws if the group does not exist.
-function update(code, change) {
+/** Forget this device's membership (Create Another Group). */
+export function leaveGroup(code) {
   const c = normalizeCode(code)
-  const group = read(c)
-  if (!group) throw new Error('No group with that code')
-  change(group)
-  write(group)
-  return group
+  try { sessionStorage.removeItem(meKey(c)) } catch { /* ignore */ }
+  try { localStorage.removeItem(meKey(c)) } catch { /* ignore */ }
 }
 
-function newMember(name) {
-  return { name: name.trim(), cuisines: [], dietary: [], budget: BUDGET.default, ready: false }
+// ---------- reading ----------
+
+/** Read the group once, or null. */
+export async function getGroup(code) {
+  return store.read(normalizeCode(code))
 }
 
-// ---------- public API ----------
+/** Call callback(group) now and on every change from any phone or tab. Returns unsubscribe(). */
+export function subscribeGroup(code, callback) {
+  return store.watch(normalizeCode(code), callback)
+}
+
+/** Members as an array: [{ id, name, cuisines, dietary, budget, ready }, ...] */
+export function getMembers(group) {
+  if (!group) return []
+  return Object.entries(group.members).map(([id, m]) => ({ id, ...m }))
+}
+
+/** Link friends can open to join, e.g. https://site/join/K7P2QX */
+export function inviteLink(code) {
+  return `${window.location.origin}/join/${normalizeCode(code)}`
+}
+
+// ---------- actions ----------
 
 /** Create a group; the creator is host. Returns { code, memberId }. */
-export function createGroup(name, start, hostName) {
+export async function createGroup(name, start, hostName) {
   if (!name?.trim()) throw new Error('Please enter a group name')
   if (!hostName?.trim()) throw new Error('Please enter your name')
 
   let code = randomCode()
-  while (read(code)) code = randomCode() // avoid the rare clash
+  while (await store.read(code)) code = randomCode() // avoid the rare clash
 
   const memberId = randomMemberId()
-  const group = {
+  const now = Date.now()
+  await store.create({
     code,
     name: name.trim(),
     hostId: memberId,
@@ -92,70 +108,32 @@ export function createGroup(name, start, hostName) {
     proposal: null,
     lastRejection: null,
     finalId: null,
-    createdAt: Date.now(),
-    updatedAt: Date.now(),
-  }
-  write(group)
-  sessionStorage.setItem(meKey(code), memberId)
+    createdAt: now,
+    updatedAt: now,
+  })
+  rememberMe(code, memberId)
   return { code, memberId }
 }
 
 /** Join a group still in the lobby. Returns memberId. */
-export function joinGroup(code, name) {
+export async function joinGroup(code, name) {
   const c = normalizeCode(code)
+  if (c.length !== 6) throw new Error('Codes are 6 characters')
   if (!name?.trim()) throw new Error('Please enter your name')
 
-  const group = read(c)
-  if (!group) throw new Error('No group with that code')
-  if (group.status !== STATUS.LOBBY) throw new Error('This group has already started')
-  if (Object.keys(group.members).length >= MAX_GROUP_SIZE) throw new Error('This group is full')
-
   const memberId = randomMemberId()
-  group.members[memberId] = newMember(name)
-  write(group)
-  sessionStorage.setItem(meKey(c), memberId)
+  await store.update(c, (g) => {
+    if (g.status !== STATUS.LOBBY) throw new Error('This group has already started')
+    if (Object.keys(g.members).length >= MAX_GROUP_SIZE) throw new Error('This group is full')
+    g.members[memberId] = newMember(name)
+  })
+  rememberMe(c, memberId)
   return memberId
 }
 
-/** Read the group once, or null. */
-export function getGroup(code) {
-  return read(normalizeCode(code))
-}
-
-/** This tab's member ID for the group, or null. */
-export function getMyMemberId(code) {
-  return sessionStorage.getItem(meKey(normalizeCode(code)))
-}
-
-/** Members as an array: [{ id, name, cuisines, dietary, budget, ready }, ...] */
-export function getMembers(group) {
-  if (!group) return []
-  return Object.entries(group.members).map(([id, m]) => ({ id, ...m }))
-}
-
-/** Call callback(group) now and on every change from any tab. Returns unsubscribe(). */
-export function subscribeGroup(code, callback) {
-  const c = normalizeCode(code)
-
-  if (!listeners.has(c)) listeners.set(c, new Set())
-  listeners.get(c).add(callback)
-
-  const onStorage = (e) => {
-    if (e.key === groupKey(c)) callback(e.newValue ? JSON.parse(e.newValue) : null)
-  }
-  window.addEventListener('storage', onStorage)
-
-  callback(read(c))
-
-  return () => {
-    listeners.get(c)?.delete(callback)
-    window.removeEventListener('storage', onStorage)
-  }
-}
-
 /** prefs = { cuisines: [], dietary: [], budget: 20 }. Empty cuisines = no preference. Sets ready: true. */
-export function savePreferences(code, memberId, prefs) {
-  update(code, (g) => {
+export async function savePreferences(code, memberId, prefs) {
+  await store.update(normalizeCode(code), (g) => {
     const m = g.members[memberId]
     if (!m) throw new Error('You are not in this group')
     g.members[memberId] = {
@@ -169,8 +147,8 @@ export function savePreferences(code, memberId, prefs) {
 }
 
 /** Host only: status → browsing. Needs 2+ members, all ready. */
-export function startBrowsing(code, memberId) {
-  update(code, (g) => {
+export async function startBrowsing(code, memberId) {
+  await store.update(normalizeCode(code), (g) => {
     if (g.hostId !== memberId) throw new Error('Only the host can start')
     const members = Object.values(g.members)
     if (members.length < 2) throw new Error('Wait for at least one friend to join')
@@ -180,8 +158,8 @@ export function startBrowsing(code, memberId) {
 }
 
 /** Add/remove from the shared shortlist (max 2). Returns the new shortlist. */
-export function toggleShortlist(code, restaurantId) {
-  const g = update(code, (g) => {
+export async function toggleShortlist(code, restaurantId) {
+  const g = await store.update(normalizeCode(code), (g) => {
     if (g.shortlist.includes(restaurantId)) {
       g.shortlist = g.shortlist.filter((id) => id !== restaurantId)
     } else {
@@ -193,8 +171,8 @@ export function toggleShortlist(code, restaurantId) {
 }
 
 /** Propose a restaurant; proposer votes yes; status → voting. */
-export function propose(code, memberId, restaurantId) {
-  update(code, (g) => {
+export async function propose(code, memberId, restaurantId) {
+  await store.update(normalizeCode(code), (g) => {
     if (!g.members[memberId]) throw new Error('You are not in this group')
     if (g.status === STATUS.VOTING) throw new Error('A vote is already happening')
     g.proposal = {
@@ -208,8 +186,8 @@ export function propose(code, memberId, restaurantId) {
 }
 
 /** yes = true/false. All yes → confirmed. Any no → browsing + lastRejection. */
-export function vote(code, memberId, yes, reason = '') {
-  update(code, (g) => {
+export async function vote(code, memberId, yes, reason = '') {
+  await store.update(normalizeCode(code), (g) => {
     if (!g.proposal) throw new Error('There is nothing to vote on')
     const m = g.members[memberId]
     if (!m) throw new Error('You are not in this group')
@@ -233,9 +211,4 @@ export function vote(code, memberId, yes, reason = '') {
       g.status = STATUS.CONFIRMED
     }
   })
-}
-
-/** Forget this tab's membership (Create Another Group). */
-export function leaveGroup(code) {
-  sessionStorage.removeItem(meKey(normalizeCode(code)))
 }

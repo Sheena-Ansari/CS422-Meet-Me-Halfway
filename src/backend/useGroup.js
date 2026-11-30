@@ -34,7 +34,7 @@ export function useGroup() {
     const base = `/g/${group.code}`
 
     if (!memberId) {
-      navigate('/join', { replace: true })
+      navigate(`/join/${group.code}`, { replace: true })
       return
     }
 

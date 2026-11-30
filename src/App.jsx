@@ -19,6 +19,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/create" element={<CreateGroup />} />
         <Route path="/join" element={<JoinGroup />} />
+        <Route path="/join/:code" element={<JoinGroup />} />
         <Route path="/g/:code/prefs" element={<Preferences />} />
         <Route path="/g/:code/lobby" element={<Lobby />} />
         <Route path="/g/:code/results" element={<Results />} />

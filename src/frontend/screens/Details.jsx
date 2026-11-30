@@ -31,9 +31,9 @@ export default function Details() {
   const r = evaluate(group, raw)
   const saved = group.shortlist.includes(id)
 
-  function action(fn) {
+  async function action(fn) {
     try {
-      fn()
+      await fn()
       setError('')
     } catch (err) {
       setError(err.message)
