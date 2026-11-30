@@ -1,5 +1,5 @@
 // Firebase connection. Owner: Abhijith.
-// Paste the config from Firebase console → Project settings → Your apps → Web app.
+// Config from Firebase console → Project settings → Your apps → Web app.
 // These values are NOT secret passwords: Firebase web config is meant to ship with the app.
 // Access is controlled by the Firestore security rules (see docs/FIREBASE.md).
 //
@@ -9,12 +9,12 @@ import { initializeApp } from 'firebase/app'
 import { getFirestore } from 'firebase/firestore'
 
 const firebaseConfig = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
+  apiKey: 'AIzaSyB6dTr5mRG4S30ZI4W8uG7NieeLofsbr2E',
+  authDomain: 'meet-me-halfway-9fa6c.firebaseapp.com',
+  projectId: 'meet-me-halfway-9fa6c',
+  storageBucket: 'meet-me-halfway-9fa6c.firebasestorage.app',
+  messagingSenderId: '787655439790',
+  appId: '1:787655439790:web:554f32b91ce398e299843f',
 }
 
 export const firebaseEnabled = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId)
