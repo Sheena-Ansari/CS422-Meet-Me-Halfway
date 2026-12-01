@@ -7,6 +7,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Header from '../components/Header'
+import RestaurantPhoto from '../components/RestaurantPhoto'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
 import { propose, startGroupPick } from '../../backend/db'
@@ -75,13 +76,7 @@ export default function Compare() {
 
             {items.map(r => (
               <div className="compare-head" key={r.id}>
-                <div className="compare-image">
-                  {r.photo ? (
-                    <img src={r.photo} alt={r.name} />
-                  ) : (
-                    '🍽️'
-                  )}
-                </div>
+                <RestaurantPhoto restaurant={r} className="compare-image" width={300} />
                 <strong>{r.name}</strong>
               </div>
             ))}

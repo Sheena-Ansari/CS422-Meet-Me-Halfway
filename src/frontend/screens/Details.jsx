@@ -6,10 +6,11 @@
 import { useState } from 'react'
 import { useParams } from 'react-router-dom'
 import Header from '../components/Header'
+import RestaurantPhoto from '../components/RestaurantPhoto'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
 import { toggleShortlist, propose } from '../../backend/db'
-import { evaluate } from '../../backend/matching'
+import { evaluate, hoursText, DAY_NAMES } from '../../backend/matching'
 import restaurants from '../../backend/data/restaurants.json'
 
 export default function Details() {
@@ -29,6 +30,7 @@ export default function Details() {
   }
 
   const r = evaluate(group, raw)
+  const today = new Date().getDay()
   const saved = group.shortlist.includes(id)
 
   async function action(fn) {
@@ -47,13 +49,7 @@ export default function Details() {
         back={`/g/${code}/results`}
       />
 
-      <div className="hero-photo">
-        {r.photo ? (
-          <img src={r.photo} alt={r.name} />
-        ) : (
-          <span>🍽️</span>
-        )}
-      </div>
+      <RestaurantPhoto restaurant={r} className="hero-photo" width={800} />
 
       <h1 className="restaurant-title">{r.name}</h1>
 
@@ -71,9 +67,7 @@ export default function Details() {
           <strong className={r.openNow ? 'green' : 'error'}>
             {r.openNow ? 'Open' : 'Closed'}
           </strong>
-          <small>
-            {r.hours?.open} – {r.hours?.close}
-          </small>
+          <small>Today: {hoursText(r, today)}</small>
         </div>
 
         <div>
@@ -103,6 +97,16 @@ export default function Details() {
           <h3>About</h3>
           <p>{r.about}</p>
 
+          <h3>Hours</h3>
+          <div className="hours-list">
+            {DAY_NAMES.map((day, i) => (
+              <div key={day} className={`hours-row ${i === today ? 'today' : ''}`}>
+                <span>{day}</span>
+                <span>{hoursText(r, i)}</span>
+              </div>
+            ))}
+          </div>
+
           <h3>Dietary Accommodations</h3>
           <div className="chips">
             {Object.entries(r.dietary || {}).map(([key, value]) => (
@@ -125,6 +129,9 @@ export default function Details() {
       ) : (
         <>
           <h3>Menu Highlights</h3>
+          {!r.menu?.length && (
+            <p className="muted">We haven't added menu items for this place yet. Use the full menu link below.</p>
+          )}
           {r.menu?.map((item, index) => (
             <div className="menu-row" key={index}>
               <span>{item.item}</span>
@@ -132,7 +139,7 @@ export default function Details() {
             </div>
           ))}
 
-          {r.menuApprox && (
+          {r.menuApprox && r.menu?.length > 0 && (
             <p className="muted">Prices are approximate.</p>
           )}
 

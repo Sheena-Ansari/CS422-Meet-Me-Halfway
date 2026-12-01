@@ -6,6 +6,7 @@
 
 import { useNavigate } from 'react-router-dom'
 import Header from '../components/Header'
+import RestaurantPhoto from '../components/RestaurantPhoto'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
 import { leaveGroup } from '../../backend/db'
@@ -66,13 +67,7 @@ export default function Confirmed() {
         <>
           <h2 className="centered">{r.name}</h2>
 
-          <div className="hero-photo">
-            {r.photo ? (
-              <img src={r.photo} alt={r.name} />
-            ) : (
-              '🍽️'
-            )}
-          </div>
+          <RestaurantPhoto restaurant={r} className="hero-photo" width={800} />
 
           <DecisionNote group={group} />
 

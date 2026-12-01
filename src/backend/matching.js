@@ -23,18 +23,57 @@ export function walkMinutes(miles) {
   return Math.max(1, Math.round(miles * 20))
 }
 
-/** True if `date` falls between restaurant.hours.open and .close ("HH:MM"). Handles closing after midnight. */
-export function isOpenNow(restaurant, date = new Date()) {
+// Hours are stored per day: { sun: [["11:00","21:00"]], mon: [], ... }
+// [] = closed that day. Two ranges = closes mid-day. "24:00" = midnight.
+// A range like ["16:00","01:00"] closes after midnight (the next morning).
+export const DAY_KEYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']
+export const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+
+const toMin = (t) => {
+  const [hh, mm] = t.split(':').map(Number)
+  return hh * 60 + mm
+}
+
+/** The [open, close] ranges for one day (0 = Sunday). Also accepts the old { open, close } format. */
+export function rangesFor(restaurant, dayIndex) {
   const h = restaurant?.hours
-  if (!h?.open || !h?.close) return false
-  const toMin = (t) => {
-    const [hh, mm] = t.split(':').map(Number)
-    return hh * 60 + mm
-  }
+  if (!h) return []
+  if (h.open && h.close) return [[h.open, h.close]]
+  return h[DAY_KEYS[dayIndex]] || []
+}
+
+/** True if the restaurant is open at `date`, using that day's hours (and last night's, if they ran past midnight). */
+export function isOpenNow(restaurant, date = new Date()) {
   const now = date.getHours() * 60 + date.getMinutes()
-  const open = toMin(h.open)
-  const close = toMin(h.close)
-  return close > open ? now >= open && now < close : now >= open || now < close
+  const today = date.getDay()
+  const yesterday = (today + 6) % 7
+  const openToday = rangesFor(restaurant, today).some(([o, c]) => {
+    const open = toMin(o)
+    const close = toMin(c)
+    return close > open ? now >= open && now < close : now >= open
+  })
+  const stillOpenFromYesterday = rangesFor(restaurant, yesterday).some(([o, c]) => {
+    const close = toMin(c)
+    return close < toMin(o) && now < close
+  })
+  return openToday || stillOpenFromYesterday
+}
+
+/** "11:00 AM" from "11:00". */
+export function formatTime(t) {
+  let [hh, mm] = t.split(':').map(Number)
+  if (hh === 24) hh = 0
+  const suffix = hh >= 12 ? 'PM' : 'AM'
+  const h12 = hh % 12 === 0 ? 12 : hh % 12
+  return `${h12}:${String(mm).padStart(2, '0')} ${suffix}`
+}
+
+/** One day's hours as text: "11:00 AM – 9:00 PM", "Open 24 hours" or "Closed". */
+export function hoursText(restaurant, dayIndex) {
+  const ranges = rangesFor(restaurant, dayIndex)
+  if (!ranges.length) return 'Closed'
+  if (ranges.length === 1 && ranges[0][0] === '00:00' && ranges[0][1] === '24:00') return 'Open 24 hours'
+  return ranges.map(([o, c]) => `${formatTime(o)} – ${formatTime(c)}`).join(', ')
 }
 
 /** Members as an array (works with the group record's members object). */

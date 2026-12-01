@@ -1,6 +1,7 @@
 // Owner: Sheena
 
 import { useNavigate } from 'react-router-dom'
+import RestaurantPhoto from './RestaurantPhoto'
 
 export default function RestaurantCard({
   restaurant: r,
@@ -16,13 +17,7 @@ export default function RestaurantCard({
         className="restaurant-main"
         onClick={() => nav(`/g/${code}/r/${r.id}`)}
       >
-        <div className="food-photo">
-          {r.photo ? (
-            <img src={r.photo} alt={r.name} />
-          ) : (
-            <span>🍽️</span>
-          )}
-        </div>
+        <RestaurantPhoto restaurant={r} className="food-photo" width={240} linkCredit={false} />
 
         <div className="restaurant-info">
           <strong>{r.name}</strong>
@@ -42,7 +37,8 @@ export default function RestaurantCard({
           </small>
 
           <small>
-            ◷ {r.miles?.toFixed(1)} mi
+            <span className={r.openNow ? 'green' : 'error'}>{r.openNow ? 'Open now' : 'Closed now'}</span>
+            {' · '}◷ {r.miles?.toFixed(1)} mi
             ({r.walkMin} min walk)
           </small>
 
