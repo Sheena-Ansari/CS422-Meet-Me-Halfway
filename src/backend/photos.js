@@ -3,7 +3,7 @@
 // Every photo must show its photographer's name (the "Photo: ..." credit).
 // Setup: docs/PHOTOS.md. With no key, the app shows the 🍽️ placeholder.
 
-const KEY = import.meta.env.VITE_GOOGLE_MAPS_KEY || ''
+const KEY = import.meta.env.VITE_GOOGLE_MAPS_KEY || 'AIzaSyB13FSVeTzovu7i8dHh1G8QWSBKXuiHsw4'
 export const photosEnabled = Boolean(KEY)
 
 // placeId -> Promise of the first photo's info. Kept only while the page is open.
