@@ -21,4 +21,5 @@ export const CUISINES = [
   ]
   
   // Every tab shows the screen that matches the group's status.
-  export const STATUS = { LOBBY: 'lobby', BROWSING: 'browsing', VOTING: 'voting', CONFIRMED: 'confirmed' }
+  // lobby → browsing → (voting | picking) → confirmed. A "no" vote or a cancelled pick goes back to browsing.
+  export const STATUS = { LOBBY: 'lobby', BROWSING: 'browsing', VOTING: 'voting', PICKING: 'picking', CONFIRMED: 'confirmed' }

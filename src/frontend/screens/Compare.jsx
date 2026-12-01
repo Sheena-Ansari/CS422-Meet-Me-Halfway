@@ -9,7 +9,7 @@ import { useNavigate } from 'react-router-dom'
 import Header from '../components/Header'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
-import { propose } from '../../backend/db'
+import { propose, startGroupPick } from '../../backend/db'
 import { evaluate } from '../../backend/matching'
 import restaurants from '../../backend/data/restaurants.json'
 
@@ -30,6 +30,14 @@ export default function Compare() {
   async function submit(id) {
     try {
       await propose(code, memberId, id)
+    } catch (err) {
+      setError(err.message)
+    }
+  }
+
+  async function groupPick() {
+    try {
+      await startGroupPick(code, memberId)
     } catch (err) {
       setError(err.message)
     }
@@ -93,6 +101,15 @@ export default function Compare() {
           </div>
 
           {error && <p className="error">{error}</p>}
+
+          <button className="btn" onClick={groupPick} style={{ marginTop: 25 }}>
+            Can't decide? Let the group pick
+          </button>
+          <p className="muted centered">
+            Everyone picks one. Most votes wins; a tie goes to the better group match.
+          </p>
+
+          <p className="muted centered">Or propose one for everyone to approve:</p>
 
           <div className="compare-actions">
             {items.map(r => (

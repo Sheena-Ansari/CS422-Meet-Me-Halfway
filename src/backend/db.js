@@ -9,6 +9,8 @@
 
 import { STATUS, BUDGET, MAX_GROUP_SIZE } from './constants.js'
 import { store } from './store.js'
+import { breakTie } from './matching.js'
+import restaurants from './data/restaurants.json'
 
 export const storageMode = store.mode // 'firebase' or 'local'
 
@@ -108,6 +110,8 @@ export async function createGroup(name, start, hostName) {
     proposal: null,
     lastRejection: null,
     finalId: null,
+    pick: null, // group pick in progress: { options, by, votes }
+    decision: null, // how the final choice was made (shown on Confirmed)
     createdAt: now,
     updatedAt: now,
   })
@@ -175,6 +179,7 @@ export async function propose(code, memberId, restaurantId) {
   await store.update(normalizeCode(code), (g) => {
     if (!g.members[memberId]) throw new Error('You are not in this group')
     if (g.status === STATUS.VOTING) throw new Error('A vote is already happening')
+    if (g.status === STATUS.PICKING) throw new Error('The group is picking between two places right now')
     g.proposal = {
       restaurantId,
       by: memberId,
@@ -208,7 +213,71 @@ export async function vote(code, memberId, yes, reason = '') {
     const allYes = Object.keys(g.members).every((id) => g.proposal.votes[id]?.vote === 'yes')
     if (allYes) {
       g.finalId = g.proposal.restaurantId
+      g.decision = { method: 'approve', winnerId: g.finalId }
       g.status = STATUS.CONFIRMED
     }
+  })
+}
+
+// ---------- group pick (tie-breaker) ----------
+// The group chooses between the 2 shortlisted places. Everyone taps one.
+// When the last person picks: most votes wins; a tie is broken by matching.breakTie
+// (higher match % → shorter walk → cheaper → coin flip). The result is saved in g.decision
+// so the Confirmed screen can explain how the group decided.
+
+/** Start a group pick between the 2 shortlisted restaurants. Status → picking. */
+export async function startGroupPick(code, memberId) {
+  await store.update(normalizeCode(code), (g) => {
+    if (!g.members[memberId]) throw new Error('You are not in this group')
+    if (g.status === STATUS.VOTING) throw new Error('A vote is already happening')
+    if (g.status === STATUS.PICKING) return // someone else already started it
+    if (g.shortlist.length !== 2) throw new Error('Shortlist exactly 2 places first')
+    g.pick = { options: [...g.shortlist], by: memberId, votes: {} }
+    g.proposal = null
+    g.lastRejection = null
+    g.status = STATUS.PICKING
+  })
+}
+
+/** Record (or change) this member's pick. When everyone has picked, decide and confirm. */
+export async function pickVote(code, memberId, restaurantId) {
+  await store.update(normalizeCode(code), (g) => {
+    if (g.status !== STATUS.PICKING || !g.pick) throw new Error('There is no group pick right now')
+    if (!g.members[memberId]) throw new Error('You are not in this group')
+    if (!g.pick.options.includes(restaurantId)) throw new Error('Pick one of the two places')
+
+    g.pick.votes[memberId] = restaurantId
+
+    const memberIds = Object.keys(g.members)
+    if (!memberIds.every((id) => g.pick.votes[id])) return // still waiting for someone
+
+    const [a, b] = g.pick.options
+    const tally = { [a]: 0, [b]: 0 }
+    memberIds.forEach((id) => { tally[g.pick.votes[id]]++ })
+
+    let decision
+    if (tally[a] !== tally[b]) {
+      const winnerId = tally[a] > tally[b] ? a : b
+      decision = { method: 'pick', winnerId, tally, tie: false }
+    } else {
+      const ra = restaurants.find((r) => r.id === a)
+      const rb = restaurants.find((r) => r.id === b)
+      const { winnerId, reason } = breakTie(g, ra, rb)
+      decision = { method: 'pick', winnerId, tally, tie: true, reason }
+    }
+
+    g.decision = decision
+    g.finalId = decision.winnerId
+    g.status = STATUS.CONFIRMED
+  })
+}
+
+/** Stop the group pick and go back to browsing. */
+export async function cancelGroupPick(code, memberId) {
+  await store.update(normalizeCode(code), (g) => {
+    if (!g.members[memberId]) throw new Error('You are not in this group')
+    if (g.status !== STATUS.PICKING) return
+    g.pick = null
+    g.status = STATUS.BROWSING
   })
 }

@@ -111,3 +111,28 @@ export function whyNoResults(group, restaurants) {
   restaurants.forEach((r) => evaluate(group, r).fails.forEach((f) => counts[f]++))
   return counts
 }
+/**
+ * Group pick tie-breaker between two restaurants (used when the vote is tied).
+ * Rule, in order: higher group match % → shorter walk → cheaper → coin flip.
+ * Returns { winnerId, reason } where reason finishes the sentence "<winner> wins because it ...".
+ * `random` can be passed in for testing.
+ */
+export function breakTie(group, a, b, random = Math.random) {
+  const ea = evaluate(group, a)
+  const eb = evaluate(group, b)
+
+  if (ea.matchPct !== eb.matchPct) {
+    const [w, l] = ea.matchPct > eb.matchPct ? [ea, eb] : [eb, ea]
+    return { winnerId: w.id, reason: `matches more of the group (${w.matchPct}% vs ${l.matchPct}%)` }
+  }
+  if (ea.walkMin !== eb.walkMin) {
+    const [w, l] = ea.walkMin < eb.walkMin ? [ea, eb] : [eb, ea]
+    return { winnerId: w.id, reason: `is a shorter walk (${w.walkMin} min vs ${l.walkMin} min)` }
+  }
+  if (ea.priceMin !== eb.priceMin) {
+    const [w, l] = ea.priceMin < eb.priceMin ? [ea, eb] : [eb, ea]
+    return { winnerId: w.id, reason: `is cheaper (from $${w.priceMin} vs $${l.priceMin})` }
+  }
+  const w = random() < 0.5 ? ea : eb
+  return { winnerId: w.id, reason: 'won the coin flip (both were equal on match, walk and price)' }
+}

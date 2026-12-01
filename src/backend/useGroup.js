@@ -4,6 +4,7 @@
 //
 // It also keeps every tab on the right screen:
 //   status "voting"    → everyone goes to /vote
+//   status "picking"   → everyone goes to /pick (group pick between the 2 shortlisted places)
 //   status "confirmed" → everyone goes to /done
 //   status "browsing"  → anyone still on lobby/prefs/vote/done goes to /results
 //   a tab that never joined this group → sent to /join
@@ -40,8 +41,9 @@ export function useGroup() {
 
     let target = null
     if (status === STATUS.VOTING && pathname !== `${base}/vote`) target = `${base}/vote`
+    else if (status === STATUS.PICKING && pathname !== `${base}/pick`) target = `${base}/pick`
     else if (status === STATUS.CONFIRMED && pathname !== `${base}/done`) target = `${base}/done`
-    else if (status === STATUS.BROWSING && /\/(lobby|prefs|vote|done)$/.test(pathname)) target = `${base}/results`
+    else if (status === STATUS.BROWSING && /\/(lobby|prefs|vote|pick|done)$/.test(pathname)) target = `${base}/results`
 
     if (target) navigate(target, { replace: true })
   }, [loaded, group, status, memberId, pathname, navigate])

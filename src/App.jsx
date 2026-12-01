@@ -10,6 +10,7 @@ import Results from './frontend/screens/Results.jsx'
 import Details from './frontend/screens/Details.jsx'
 import Compare from './frontend/screens/Compare.jsx'
 import Vote from './frontend/screens/Vote.jsx'
+import GroupPick from './frontend/screens/GroupPick.jsx'
 import Confirmed from './frontend/screens/Confirmed.jsx'
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="/g/:code/r/:id" element={<Details />} />
         <Route path="/g/:code/compare" element={<Compare />} />
         <Route path="/g/:code/vote" element={<Vote />} />
+        <Route path="/g/:code/pick" element={<GroupPick />} />
         <Route path="/g/:code/done" element={<Confirmed />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

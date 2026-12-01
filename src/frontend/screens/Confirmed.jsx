@@ -12,6 +12,30 @@ import { leaveGroup } from '../../backend/db'
 import { evaluate } from '../../backend/matching'
 import restaurants from '../../backend/data/restaurants.json'
 
+// Explains how the group reached its decision (group pick, tie-breaker, or everyone approved).
+function DecisionNote({ group }) {
+  const d = group.decision
+  if (!d) return null
+  const nameOf = id => restaurants.find(r => r.id === id)?.name ?? ''
+
+  let text
+  if (d.method === 'approve') {
+    text = 'Everyone approved this place.'
+  } else if (d.tie) {
+    const n = Object.values(d.tally)[0]
+    text = `It was a ${n}–${n} tie. ${nameOf(d.winnerId)} wins because it ${d.reason}.`
+  } else {
+    const [a, b] = Object.entries(d.tally).sort((x, y) => y[1] - x[1])
+    text = `Group pick: ${nameOf(a[0])} won ${a[1]}–${b[1]}.`
+  }
+
+  return (
+    <div className="notice centered">
+      <strong>How you decided:</strong> {text}
+    </div>
+  )
+}
+
 export default function Confirmed() {
   const { code, group, loaded } = useGroup()
   const nav = useNavigate()
@@ -49,6 +73,8 @@ export default function Confirmed() {
               '🍽️'
             )}
           </div>
+
+          <DecisionNote group={group} />
 
           <div className="confirmation-info">
             <p>📍 {r.address}</p>
