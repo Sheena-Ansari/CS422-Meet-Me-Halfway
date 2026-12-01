@@ -579,3 +579,42 @@ progress {
   .food-photo { width: 83px; min-width: 83px; }
   .restaurant-info strong { font-size: 13px; }
 }
+
+/* Group pick */
+.pick-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+.pick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.pick-card.selected {
+  border-color: var(--teal);
+  background: var(--teal-light);
+}
+.pick-photo {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--chip);
+  font-size: 28px;
+  overflow: hidden;
+}
+.pick-photo img { width: 100%; height: 100%; object-fit: cover; }
+.pick-count { font-weight: 700; color: var(--navy); margin-top: 4px; }
+.pick-mine { color: var(--teal); font-size: 12px; font-weight: 600; }

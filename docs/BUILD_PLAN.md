@@ -187,7 +187,9 @@ All within 2 miles of 900 W Taylor St: Taylor Street / Little Italy, University 
 }
 ```
 
-- `status`: `lobby` → `browsing` → `voting` → `confirmed` (back to `browsing` on any no).
+- `status`: `lobby` → `browsing` → `voting` or `picking` → `confirmed` (back to `browsing` on any no, or if a group pick is cancelled).
+- `pick` (group pick between the 2 shortlisted places): `{ "options": ["idof", "greek-islands"], "by": "m_ab12", "votes": { "m_ab12": "idof" } }`. Most votes wins; a tie is broken by `matching.breakTie`: higher group match % → shorter walk → cheaper → coin flip.
+- `decision` (shown on Decision Confirmed): `{ "method": "pick", "winnerId": "idof", "tally": { "idof": 1, "greek-islands": 1 }, "tie": true, "reason": "is a shorter walk (8 min vs 12 min)" }`, or `{ "method": "approve", "winnerId": "..." }` when everyone approved a proposal.
 - Empty `cuisines` means "No preference".
 - Each tab's own member ID lives in `sessionStorage` (`mmh:me:K7P2QX`).
 - Starting locations are a short fixed list (900 W Taylor St, UIC Student Center East, Student Center West, Richard J. Daley Library) with coordinates stored, so no address lookup is needed.
