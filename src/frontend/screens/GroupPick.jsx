@@ -5,6 +5,7 @@
 
 import { useState } from 'react'
 import Header from '../components/Header'
+import RestaurantPhoto from '../components/RestaurantPhoto'
 import MemberAvatar from '../components/MemberAvatar'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
@@ -75,9 +76,7 @@ export default function GroupPick() {
               disabled={busy}
               aria-pressed={mine}
             >
-              <div className="pick-photo">
-                {r.photo ? <img src={r.photo} alt={r.name} /> : '🍽️'}
-              </div>
+              <RestaurantPhoto restaurant={r} className="pick-photo" width={300} linkCredit={false} />
               <strong>{r.name}</strong>
               <small>{r.cuisine} · {r.walkMin} min walk</small>
               <small>${r.priceMin}–${r.priceMax} · {r.matchPct}% match</small>

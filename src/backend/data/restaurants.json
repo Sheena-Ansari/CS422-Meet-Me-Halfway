@@ -7,7 +7,7 @@
     "lng": -87.653029,
     "cuisine": "Thai",
     "rating": 4.3,
-    "reviewCount": 454,
+    "reviewCount": 455,
     "priceMin": 10,
     "priceMax": 16,
     "dietary": {
@@ -16,8 +16,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "11:00",
-      "close": "19:30"
+      "sun": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "19:30"
+        ]
+      ]
     },
     "about": "Small Taylor Street spot for Thai noodles, curries and rice dishes, with tofu options.",
     "menu": [
@@ -40,8 +80,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.google.com/maps/search/?api=1&query=Thai+Bowl+1049+W+Taylor+St+Chicago&query_place_id=ChIJIS2xdeQsDogR6lM4WLXiLG4",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thai+Bowl+1049+W+Taylor+St+Chicago&query_place_id=ChIJIS2xdeQsDogR6lM4WLXiLG4"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thai+Bowl+1049+W+Taylor+St+Chicago&query_place_id=ChIJIS2xdeQsDogR6lM4WLXiLG4",
+    "placeId": "ChIJIS2xdeQsDogR6lM4WLXiLG4"
   },
   {
     "id": "idof",
@@ -51,7 +91,7 @@
     "lng": -87.655404,
     "cuisine": "Mediterranean",
     "rating": 4.2,
-    "reviewCount": 549,
+    "reviewCount": 551,
     "priceMin": 10,
     "priceMax": 16,
     "dietary": {
@@ -60,8 +100,48 @@
       "vegan": true
     },
     "hours": {
-      "open": "11:00",
-      "close": "21:00"
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
     },
     "about": "Fast-casual Mediterranean: build-your-own plates, wraps and hummus bowls. Halal meats and many vegan options.",
     "menu": [
@@ -84,8 +164,8 @@
     ],
     "menuApprox": false,
     "menuUrl": "https://menupages.com/idof-i-dream-of-falafel/1129-w-taylor-st-chicago",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=IDOF+-+I+Dream+of+Falafel+1129+W+Taylor+St+Chicago&query_place_id=ChIJdwU1suMsDogRiA5_wb-dnFE"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=IDOF+-+I+Dream+of+Falafel+1129+W+Taylor+St+Chicago&query_place_id=ChIJdwU1suMsDogRiA5_wb-dnFE",
+    "placeId": "ChIJdwU1suMsDogRiA5_wb-dnFE"
   },
   {
     "id": "cairo-kebab",
@@ -95,7 +175,7 @@
     "lng": -87.646281,
     "cuisine": "Middle Eastern",
     "rating": 4.8,
-    "reviewCount": 1312,
+    "reviewCount": 1318,
     "priceMin": 12,
     "priceMax": 25,
     "dietary": {
@@ -104,8 +184,43 @@
       "vegan": false
     },
     "hours": {
-      "open": "11:00",
-      "close": "21:00"
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
     },
     "about": "Halal Egyptian and Middle Eastern kitchen near Maxwell Street: kebabs, falafel, hummus and wraps. Closed Mondays.",
     "menu": [
@@ -128,8 +243,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.ubereats.com/store/cairo-kebab-maxwell-st/PQ-Iy8bTUsShHxgiDECDdg",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Kebab+730+W+Maxwell+St+Chicago&query_place_id=ChIJcx6UUeXSD4gRKnrXz_0D0es"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Kebab+730+W+Maxwell+St+Chicago&query_place_id=ChIJcx6UUeXSD4gRKnrXz_0D0es",
+    "placeId": "ChIJcx6UUeXSD4gRKnrXz_0D0es"
   },
   {
     "id": "ghareeb-nawaz",
@@ -138,8 +253,8 @@
     "lat": 41.866595,
     "lng": -87.647312,
     "cuisine": "Indian",
-    "rating": 3.9,
-    "reviewCount": 1647,
+    "rating": 4.0,
+    "reviewCount": 1650,
     "priceMin": 7,
     "priceMax": 14,
     "dietary": {
@@ -148,8 +263,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "10:00",
-      "close": "22:00"
+      "sun": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ]
     },
     "about": "Halal Indian and Pakistani counter-service spot by campus, known for big, cheap biryani plates.",
     "menu": [
@@ -172,8 +327,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://order.online/store/ghareeb-nawaz-express-roosevelt-rd-179401",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ghareeb+Nawaz+UIC+807+W+Roosevelt+Rd+Chicago&query_place_id=ChIJQ5WH6-8sDogRiOSiAaMLbus"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ghareeb+Nawaz+UIC+807+W+Roosevelt+Rd+Chicago&query_place_id=ChIJQ5WH6-8sDogRiOSiAaMLbus",
+    "placeId": "ChIJQ5WH6-8sDogRiOSiAaMLbus"
   },
   {
     "id": "bereket",
@@ -183,7 +338,7 @@
     "lng": -87.634808,
     "cuisine": "Middle Eastern",
     "rating": 4.4,
-    "reviewCount": 1198,
+    "reviewCount": 1230,
     "priceMin": 13,
     "priceMax": 25,
     "dietary": {
@@ -192,8 +347,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "10:00",
-      "close": "22:00"
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
     },
     "about": "Halal-certified Turkish restaurant in the Loop: doner, kebabs, lahmacun and lentil soup.",
     "menu": [
@@ -216,8 +411,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://slicelife.com/restaurants/il/chicago/60606/bereket-turkish-mediterranean-restaurant/menu",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bereket+Turkish+Mediterranean+333+S+Franklin+St+Chicago&query_place_id=ChIJRWQu36otDogRiuUdoiJ96rg"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bereket+Turkish+Mediterranean+333+S+Franklin+St+Chicago&query_place_id=ChIJRWQu36otDogRiuUdoiJ96rg",
+    "placeId": "ChIJRWQu36otDogRiuUdoiJ96rg"
   },
   {
     "id": "tuscany",
@@ -227,7 +422,7 @@
     "lng": -87.651887,
     "cuisine": "Italian",
     "rating": 4.6,
-    "reviewCount": 1165,
+    "reviewCount": 1169,
     "priceMin": 18,
     "priceMax": 32,
     "dietary": {
@@ -236,8 +431,43 @@
       "vegan": false
     },
     "hours": {
-      "open": "16:00",
-      "close": "21:00"
+      "sun": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ]
     },
     "about": "Classic sit-down Italian restaurant on Taylor Street. Dinner only; closed Mondays.",
     "menu": [
@@ -260,8 +490,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.ubereats.com/store/tuscany-on-taylor/zHQZb93eW8u2uGsWl0vELA/",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tuscany+Taylor+1014+W+Taylor+St+Chicago&query_place_id=ChIJV4wnQOQsDogRdGo2O6bsRVc"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tuscany+Taylor+1014+W+Taylor+St+Chicago&query_place_id=ChIJV4wnQOQsDogRdGo2O6bsRVc",
+    "placeId": "ChIJV4wnQOQsDogRdGo2O6bsRVc"
   },
   {
     "id": "als-beef",
@@ -269,9 +499,9 @@
     "address": "1079 W Taylor St, Chicago, IL 60607",
     "lat": 41.869327,
     "lng": -87.654014,
-    "cuisine": "American",
+    "cuisine": "Sandwiches",
     "rating": 4.1,
-    "reviewCount": 2839,
+    "reviewCount": 2847,
     "priceMin": 9,
     "priceMax": 15,
     "dietary": {
@@ -280,8 +510,43 @@
       "vegan": false
     },
     "hours": {
-      "open": "09:00",
-      "close": "23:00"
+      "sun": [],
+      "mon": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
     },
     "about": "Long-running Chicago Italian beef stand on Taylor Street. Closed Sundays.",
     "menu": [
@@ -304,8 +569,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.alsbeef.com",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%27s+%231+Italian+Beef+1079+W+Taylor+St+Chicago&query_place_id=ChIJ6SVtkeMsDogRhrNdhkJarlY"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al%27s+%231+Italian+Beef+1079+W+Taylor+St+Chicago&query_place_id=ChIJ6SVtkeMsDogRhrNdhkJarlY",
+    "placeId": "ChIJ6SVtkeMsDogRhrNdhkJarlY"
   },
   {
     "id": "pompei",
@@ -315,7 +580,7 @@
     "lng": -87.665579,
     "cuisine": "Italian",
     "rating": 4.4,
-    "reviewCount": 2999,
+    "reviewCount": 3009,
     "priceMin": 9,
     "priceMax": 16,
     "dietary": {
@@ -324,8 +589,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "10:00",
-      "close": "20:00"
+      "sun": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
     },
     "about": "Casual Taylor Street Italian bakery and restaurant: pizza by the slice, pastas and sandwiches.",
     "menu": [
@@ -348,8 +653,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.opentable.com/r/pompei-taylor-chicago",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pompei+1531+W+Taylor+St+Chicago&query_place_id=ChIJZ12RrRstDogRNpXqkU2On5s"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pompei+1531+W+Taylor+St+Chicago&query_place_id=ChIJZ12RrRstDogRNpXqkU2On5s",
+    "placeId": "ChIJZ12RrRstDogRNpXqkU2On5s"
   },
   {
     "id": "pazza-pizza",
@@ -359,7 +664,7 @@
     "lng": -87.656519,
     "cuisine": "Pizza",
     "rating": 4.6,
-    "reviewCount": 228,
+    "reviewCount": 240,
     "priceMin": 5,
     "priceMax": 16,
     "dietary": {
@@ -368,8 +673,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "11:00",
-      "close": "01:00"
+      "sun": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "03:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "03:00"
+        ]
+      ]
     },
     "about": "Late-night thin-crust pizza and wings on Taylor Street, open until 1 AM most nights.",
     "menu": [
@@ -392,8 +737,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.toasttab.com/local/order/pazza-pizza-2",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pazza+Pizza+1158+W+Taylor+St+Chicago&query_place_id=ChIJwUq8PyctDogR5NTcuuoL-nc"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pazza+Pizza+1158+W+Taylor+St+Chicago&query_place_id=ChIJwUq8PyctDogR5NTcuuoL-nc",
+    "placeId": "ChIJwUq8PyctDogR5NTcuuoL-nc"
   },
   {
     "id": "white-palace",
@@ -403,7 +748,7 @@
     "lng": -87.638978,
     "cuisine": "American",
     "rating": 4.2,
-    "reviewCount": 4505,
+    "reviewCount": 4518,
     "priceMin": 9,
     "priceMax": 16,
     "dietary": {
@@ -412,8 +757,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "00:00",
-      "close": "24:00"
+      "sun": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "mon": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "24:00"
+        ]
+      ]
     },
     "about": "Classic 24-hour Chicago diner on Canal Street: breakfast all day, burgers and plates.",
     "menu": [
@@ -436,8 +821,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://order.online/store/-184033/",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Palace+Grill+1159+S+Canal+St+Chicago&query_place_id=ChIJxQqi1uwsDogRGVPqkwQo7F0"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=White+Palace+Grill+1159+S+Canal+St+Chicago&query_place_id=ChIJxQqi1uwsDogRGVPqkwQo7F0",
+    "placeId": "ChIJxQqi1uwsDogRGVPqkwQo7F0"
   },
   {
     "id": "greek-islands",
@@ -445,9 +830,9 @@
     "address": "200 S Halsted St, Chicago, IL 60661",
     "lat": 41.879006,
     "lng": -87.647544,
-    "cuisine": "Mediterranean",
+    "cuisine": "Greek",
     "rating": 4.6,
-    "reviewCount": 6085,
+    "reviewCount": 6102,
     "priceMin": 15,
     "priceMax": 30,
     "dietary": {
@@ -456,8 +841,43 @@
       "vegan": false
     },
     "hours": {
-      "open": "11:00",
-      "close": "21:00"
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ]
     },
     "about": "Large, long-running Greektown restaurant known for saganaki and Greek family-style plates. Closed Mondays.",
     "menu": [
@@ -480,8 +900,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://order.toasttab.com/online/greek-islands-restaurant-chicago-200-s-halsted-street",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Greek+Islands+200+S+Halsted+St+Chicago&query_place_id=ChIJffLJO8MsDogRLv-ZPBnvROI"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Greek+Islands+200+S+Halsted+St+Chicago&query_place_id=ChIJffLJO8MsDogRLv-ZPBnvROI",
+    "placeId": "ChIJffLJO8MsDogRLv-ZPBnvROI"
   },
   {
     "id": "two-shades",
@@ -491,7 +911,7 @@
     "lng": -87.656329,
     "cuisine": "Cafe",
     "rating": 4.5,
-    "reviewCount": 295,
+    "reviewCount": 296,
     "priceMin": 6,
     "priceMax": 14,
     "dietary": {
@@ -500,8 +920,48 @@
       "vegan": false
     },
     "hours": {
-      "open": "07:00",
-      "close": "15:00"
+      "sun": [
+        [
+          "08:00",
+          "15:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "15:00"
+        ]
+      ]
     },
     "about": "Neighborhood coffee shop and cafe on Taylor Street with breakfast, sandwiches and salads.",
     "menu": [
@@ -524,8 +984,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.doordash.com/store/2558385",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two+Shades+Cafe+1152+W+Taylor+St+Chicago&query_place_id=ChIJaxnZxBEtDogRviWJKzcqbJc"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Two+Shades+Cafe+1152+W+Taylor+St+Chicago&query_place_id=ChIJaxnZxBEtDogRviWJKzcqbJc",
+    "placeId": "ChIJaxnZxBEtDogRviWJKzcqbJc"
   },
   {
     "id": "one-more-sushi",
@@ -535,7 +995,7 @@
     "lng": -87.664916,
     "cuisine": "Japanese",
     "rating": 4.9,
-    "reviewCount": 725,
+    "reviewCount": 783,
     "priceMin": 10,
     "priceMax": 18,
     "dietary": {
@@ -544,8 +1004,48 @@
       "vegan": true
     },
     "hours": {
-      "open": "11:00",
-      "close": "21:00"
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:45"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:45"
+        ]
+      ]
     },
     "about": "Quick, affordable sushi and rolls on west Taylor Street, including vegetable rolls.",
     "menu": [
@@ -568,8 +1068,8 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.doordash.com/store/one-more-sushi-express-26147619/",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=One+More+Sushi+Express+1519+W+Taylor+St+Chicago&query_place_id=ChIJzZDgQUgtDogR21d3pCTEq6w"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=One+More+Sushi+Express+1519+W+Taylor+St+Chicago&query_place_id=ChIJzZDgQUgtDogR21d3pCTEq6w",
+    "placeId": "ChIJzZDgQUgtDogR21d3pCTEq6w"
   },
   {
     "id": "veggie-house",
@@ -579,7 +1079,7 @@
     "lng": -87.632796,
     "cuisine": "Chinese",
     "rating": 4.6,
-    "reviewCount": 784,
+    "reviewCount": 788,
     "priceMin": 10,
     "priceMax": 19,
     "dietary": {
@@ -588,8 +1088,43 @@
       "vegan": true
     },
     "hours": {
-      "open": "11:30",
-      "close": "21:00"
+      "sun": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "tue": [],
+      "wed": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ]
     },
     "about": "Vegetarian Chinese restaurant in Chinatown with many vegan dishes and mock-meat plates. Closed Tuesdays.",
     "menu": [
@@ -612,8 +1147,8 @@
     ],
     "menuApprox": false,
     "menuUrl": "https://menupages.com/veggie-house/2109-s-china-pl-chicago",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Veggie+House+2109+S+China+Pl+Chicago&query_place_id=ChIJYQb_ca8tDogRmMp-PPfgUE8"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Veggie+House+2109+S+China+Pl+Chicago&query_place_id=ChIJYQb_ca8tDogRmMp-PPfgUE8",
+    "placeId": "ChIJYQb_ca8tDogRmMp-PPfgUE8"
   },
   {
     "id": "la-luna",
@@ -623,7 +1158,7 @@
     "lng": -87.65665,
     "cuisine": "Mexican",
     "rating": 4.7,
-    "reviewCount": 3399,
+    "reviewCount": 3452,
     "priceMin": 14,
     "priceMax": 26,
     "dietary": {
@@ -632,8 +1167,43 @@
       "vegan": false
     },
     "hours": {
-      "open": "16:00",
-      "close": "23:00"
+      "sun": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "01:00"
+        ]
+      ]
     },
     "about": "Popular Pilsen Mexican restaurant and bar with tacos, enchiladas and margaritas. Closed Mondays.",
     "menu": [
@@ -656,7 +1226,4794 @@
     ],
     "menuApprox": true,
     "menuUrl": "https://www.toasttab.com/local/lalunachicago/r-14e494a1-4c0f-4892-914f-8d14a24e8fba",
-    "photo": "",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La+Luna+1726+S+Racine+Ave+Chicago&query_place_id=ChIJqYUIzlstDogRhpkfbOcPTKg"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La+Luna+1726+S+Racine+Ave+Chicago&query_place_id=ChIJqYUIzlstDogRhpkfbOcPTKg",
+    "placeId": "ChIJqYUIzlstDogRhpkfbOcPTKg"
+  },
+  {
+    "id": "busy-burger",
+    "name": "Busy Burger",
+    "placeId": "ChIJ9Uqwt-MsDogRRigrKEAscow",
+    "address": "1120 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869581,
+    "lng": -87.655135,
+    "cuisine": "Burgers",
+    "rating": 4.4,
+    "reviewCount": 2006,
+    "priceMin": 8,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ]
+    },
+    "about": "Taylor Street burger counter with smash burgers, fries and shakes; veggie burger available.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Busy+Burger+1120+W+Taylor+St+Chicago&query_place_id=ChIJ9Uqwt-MsDogRRigrKEAscow",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Busy+Burger+1120+W+Taylor+St+Chicago&query_place_id=ChIJ9Uqwt-MsDogRRigrKEAscow"
+  },
+  {
+    "id": "salt-burgers",
+    "name": "SALT Burgers + Fries",
+    "placeId": "ChIJX27P5LctDogR3QP9D2Jr6mc",
+    "address": "1139 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869235,
+    "lng": -87.655784,
+    "cuisine": "Burgers",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "priceMin": 9,
+    "priceMax": 16,
+    "dietary": {
+      "halal": true,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Smash burgers and fries. The SALT chain uses certified zabihah halal beef; Impossible burger available.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=SALT+Burgers+%2B+Fries+1139+W+Taylor+St+Chicago&query_place_id=ChIJX27P5LctDogR3QP9D2Jr6mc",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SALT+Burgers+%2B+Fries+1139+W+Taylor+St+Chicago&query_place_id=ChIJX27P5LctDogR3QP9D2Jr6mc"
+  },
+  {
+    "id": "au-cheval",
+    "name": "Au Cheval",
+    "placeId": "ChIJ78NyRsUsDogR6AqyYoPrts4",
+    "address": "800 W Randolph St, Chicago, IL 60607",
+    "lat": 41.88463,
+    "lng": -87.647587,
+    "cuisine": "Burgers",
+    "rating": 4.7,
+    "reviewCount": 13596,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "22:15"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "23:15"
+        ]
+      ]
+    },
+    "about": "Famous West Loop diner known for its double cheeseburger. Expect a wait at peak times.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Au+Cheval+800+W+Randolph+St+Chicago&query_place_id=ChIJ78NyRsUsDogR6AqyYoPrts4",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Au+Cheval+800+W+Randolph+St+Chicago&query_place_id=ChIJ78NyRsUsDogR6AqyYoPrts4"
+  },
+  {
+    "id": "cant-believe-not-meat",
+    "name": "Can't Believe It's Not Meat",
+    "placeId": "ChIJMUbed5fTD4gRyv5wX4-CHUI",
+    "address": "226 W Chicago Ave, Chicago, IL 60654",
+    "lat": 41.896791,
+    "lng": -87.635309,
+    "cuisine": "Burgers",
+    "rating": 4.3,
+    "reviewCount": 582,
+    "priceMin": 12,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "19:00"
+        ]
+      ]
+    },
+    "about": "Fully plant-based burgers, wings and comfort food in River North.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Can%27t+Believe+It%27s+Not+Meat+226+W+Chicago+Ave+Chicago&query_place_id=ChIJMUbed5fTD4gRyv5wX4-CHUI",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Can%27t+Believe+It%27s+Not+Meat+226+W+Chicago+Ave+Chicago&query_place_id=ChIJMUbed5fTD4gRyv5wX4-CHUI"
+  },
+  {
+    "id": "oakville-grill",
+    "name": "The Oakville Grill & Cellar",
+    "placeId": "ChIJsZEf8TktDogRSoFQbesA8jM",
+    "address": "163 N Green St, Chicago, IL 60607",
+    "lat": 41.884781,
+    "lng": -87.648495,
+    "cuisine": "American",
+    "rating": 4.8,
+    "reviewCount": 3961,
+    "priceMin": 25,
+    "priceMax": 45,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Californian-style grill in the West Loop with seasonal plates and wood-fired dishes.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=The+Oakville+Grill+%26+Cellar+163+N+Green+St+Chicago&query_place_id=ChIJsZEf8TktDogRSoFQbesA8jM",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Oakville+Grill+%26+Cellar+163+N+Green+St+Chicago&query_place_id=ChIJsZEf8TktDogRSoFQbesA8jM"
+  },
+  {
+    "id": "mannys",
+    "name": "Manny's Cafeteria & Delicatessen",
+    "placeId": "ChIJHUgwtu0sDogR1e1GW8Y73QI",
+    "address": "1141 S Jefferson St, Chicago, IL 60607",
+    "lat": 41.867956,
+    "lng": -87.641965,
+    "cuisine": "Sandwiches",
+    "rating": 4.5,
+    "reviewCount": 4802,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "08:00",
+          "15:30"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    "about": "Classic Chicago Jewish deli and cafeteria, famous for its corned beef sandwiches.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Manny%27s+Cafeteria+%26+Delicatessen+1141+S+Jefferson+St+Chicago&query_place_id=ChIJHUgwtu0sDogR1e1GW8Y73QI",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Manny%27s+Cafeteria+%26+Delicatessen+1141+S+Jefferson+St+Chicago&query_place_id=ChIJHUgwtu0sDogR1e1GW8Y73QI"
+  },
+  {
+    "id": "fontanos",
+    "name": "Fontano's Subs",
+    "placeId": "ChIJG5qZS-EsDogRzJ1usu42NU8",
+    "address": "1058 W Polk St, Chicago, IL 60607",
+    "lat": 41.871954,
+    "lng": -87.653386,
+    "cuisine": "Sandwiches",
+    "rating": 4.7,
+    "reviewCount": 1153,
+    "priceMin": 9,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [],
+      "mon": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "16:00"
+        ]
+      ]
+    },
+    "about": "Little Italy sub shop near campus with big Italian subs and a veggie sub.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Fontano%27s+Subs+1058+W+Polk+St+Chicago&query_place_id=ChIJG5qZS-EsDogRzJ1usu42NU8",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fontano%27s+Subs+1058+W+Polk+St+Chicago&query_place_id=ChIJG5qZS-EsDogRzJ1usu42NU8"
+  },
+  {
+    "id": "conte-di-savoia",
+    "name": "Conte Di Savoia",
+    "placeId": "ChIJt_bkiBstDogRAqE4YyMxdzs",
+    "address": "1438 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869558,
+    "lng": -87.66324,
+    "cuisine": "Sandwiches",
+    "rating": 4.7,
+    "reviewCount": 902,
+    "priceMin": 9,
+    "priceMax": 16,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "09:00",
+          "16:00"
+        ]
+      ],
+      "mon": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "about": "Italian grocery and deli on Taylor Street making made-to-order subs.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Conte+Di+Savoia+1438+W+Taylor+St+Chicago&query_place_id=ChIJt_bkiBstDogRAqE4YyMxdzs",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Conte+Di+Savoia+1438+W+Taylor+St+Chicago&query_place_id=ChIJt_bkiBstDogRAqE4YyMxdzs"
+  },
+  {
+    "id": "sweet-maple",
+    "name": "Sweet Maple Cafe",
+    "placeId": "ChIJU7icTRwtDogRy1nbEsdRSGc",
+    "address": "1339 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869192,
+    "lng": -87.660709,
+    "cuisine": "Breakfast & Brunch",
+    "rating": 4.5,
+    "reviewCount": 1875,
+    "priceMin": 12,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "13:30"
+        ]
+      ],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        [
+          "07:00",
+          "13:30"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "13:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "13:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "13:30"
+        ]
+      ]
+    },
+    "about": "Busy Taylor Street breakfast spot known for its biscuits and pancakes. Daytime only.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Sweet+Maple+Cafe+1339+W+Taylor+St+Chicago&query_place_id=ChIJU7icTRwtDogRy1nbEsdRSGc",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sweet+Maple+Cafe+1339+W+Taylor+St+Chicago&query_place_id=ChIJU7icTRwtDogRy1nbEsdRSGc"
+  },
+  {
+    "id": "stax-cafe",
+    "name": "Stax Cafe",
+    "placeId": "ChIJde-CZxwtDogRbL_SWphLBEk",
+    "address": "1401 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869104,
+    "lng": -87.661794,
+    "cuisine": "Breakfast & Brunch",
+    "rating": 4.4,
+    "reviewCount": 1609,
+    "priceMin": 12,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "15:30"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:30"
+        ]
+      ]
+    },
+    "about": "Breakfast and lunch cafe on Taylor Street with pancakes, skillets and sandwiches.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Stax+Cafe+1401+W+Taylor+St+Chicago&query_place_id=ChIJde-CZxwtDogRbL_SWphLBEk",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stax+Cafe+1401+W+Taylor+St+Chicago&query_place_id=ChIJde-CZxwtDogRbL_SWphLBEk"
+  },
+  {
+    "id": "honey-berry",
+    "name": "Honey Berry Pancakes and Cafe",
+    "placeId": "ChIJAf7ePOMtDogRxdmkmnpdIkA",
+    "address": "901 S State St, Chicago, IL 60605",
+    "lat": 41.870265,
+    "lng": -87.627227,
+    "cuisine": "Breakfast & Brunch",
+    "rating": 4.0,
+    "reviewCount": 1351,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    },
+    "about": "South Loop pancake house with breakfast all day.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Honey+Berry+Pancakes+and+Cafe+901+S+State+St+Chicago&query_place_id=ChIJAf7ePOMtDogRxdmkmnpdIkA",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Honey+Berry+Pancakes+and+Cafe+901+S+State+St+Chicago&query_place_id=ChIJAf7ePOMtDogRxdmkmnpdIkA"
+  },
+  {
+    "id": "breakfast-house",
+    "name": "Breakfast House",
+    "placeId": "ChIJF2VuWDEtDogRyLEDGtBvRMQ",
+    "address": "1800 W Grand Ave, Chicago, IL 60622",
+    "lat": 41.891012,
+    "lng": -87.672154,
+    "cuisine": "Breakfast & Brunch",
+    "rating": 4.6,
+    "reviewCount": 1317,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "14:30"
+        ]
+      ]
+    },
+    "about": "Neighborhood breakfast and brunch diner on Grand Ave.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Breakfast+House+1800+W+Grand+Ave+Chicago&query_place_id=ChIJF2VuWDEtDogRyLEDGtBvRMQ",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Breakfast+House+1800+W+Grand+Ave+Chicago&query_place_id=ChIJF2VuWDEtDogRyLEDGtBvRMQ"
+  },
+  {
+    "id": "ground-up",
+    "name": "Ground Up Coffee & Bites",
+    "placeId": "ChIJ999DbN0sDogRB2Ho8jh6wf0",
+    "address": "900 W Van Buren St, Chicago, IL 60607",
+    "lat": 41.876773,
+    "lng": -87.649747,
+    "cuisine": "Cafe",
+    "rating": 4.6,
+    "reviewCount": 835,
+    "priceMin": 5,
+    "priceMax": 12,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:30",
+          "17:00"
+        ]
+      ],
+      "mon": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "17:00"
+        ]
+      ]
+    },
+    "about": "Coffee shop near UIC with pastries, breakfast sandwiches and space to study.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Ground+Up+Coffee+%26+Bites+900+W+Van+Buren+St+Chicago&query_place_id=ChIJ999DbN0sDogRB2Ho8jh6wf0",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ground+Up+Coffee+%26+Bites+900+W+Van+Buren+St+Chicago&query_place_id=ChIJ999DbN0sDogRB2Ho8jh6wf0"
+  },
+  {
+    "id": "cafe-tabeeb",
+    "name": "Cafe Tabeeb",
+    "placeId": "ChIJ_QnXr4gtDogRsYnSeIVDkcM",
+    "address": "712 S Wells St, Chicago, IL 60607",
+    "lat": 41.87246,
+    "lng": -87.633741,
+    "cuisine": "Cafe",
+    "rating": 4.8,
+    "reviewCount": 117,
+    "priceMin": 5,
+    "priceMax": 12,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "17:00"
+        ]
+      ]
+    },
+    "about": "South Loop cafe with specialty coffee, tea and light bites.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Tabeeb+712+S+Wells+St+Chicago&query_place_id=ChIJ_QnXr4gtDogRsYnSeIVDkcM",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Tabeeb+712+S+Wells+St+Chicago&query_place_id=ChIJ_QnXr4gtDogRsYnSeIVDkcM"
+  },
+  {
+    "id": "tous-les-jours-taylor",
+    "name": "Tous Les Jours",
+    "placeId": "ChIJ9_dubgAtDogRLEOynKjjnW0",
+    "address": "1431 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869182,
+    "lng": -87.662818,
+    "cuisine": "Bakery & Dessert",
+    "rating": 4.1,
+    "reviewCount": 147,
+    "priceMin": 4,
+    "priceMax": 10,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Korean-French bakery chain with breads, cakes and coffee on Taylor Street.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Tous+Les+Jours+1431+W+Taylor+St+Chicago&query_place_id=ChIJ9_dubgAtDogRLEOynKjjnW0",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tous+Les+Jours+1431+W+Taylor+St+Chicago&query_place_id=ChIJ9_dubgAtDogRLEOynKjjnW0"
+  },
+  {
+    "id": "levain",
+    "name": "Levain Bakery",
+    "placeId": "ChIJQ8Q544EtDogRMQnTIEZEg9g",
+    "address": "840 W Randolph St, Chicago, IL 60607",
+    "lat": 41.884676,
+    "lng": -87.649037,
+    "cuisine": "Bakery & Dessert",
+    "rating": 4.5,
+    "reviewCount": 645,
+    "priceMin": 5,
+    "priceMax": 10,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:30",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "New York bakery famous for its thick, gooey cookies, on Randolph St.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Levain+Bakery+840+W+Randolph+St+Chicago&query_place_id=ChIJQ8Q544EtDogRMQnTIEZEg9g",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Levain+Bakery+840+W+Randolph+St+Chicago&query_place_id=ChIJQ8Q544EtDogRMQnTIEZEg9g"
+  },
+  {
+    "id": "giordanos",
+    "name": "Giordano's",
+    "placeId": "ChIJD2CpscIsDogRLMsW3tLKnME",
+    "address": "815 W Van Buren St, Chicago, IL 60607",
+    "lat": 41.876388,
+    "lng": -87.647932,
+    "cuisine": "Pizza",
+    "rating": 4.5,
+    "reviewCount": 3131,
+    "priceMin": 14,
+    "priceMax": 28,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Chicago stuffed deep-dish pizza chain. Deep dish takes about 45 minutes.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Giordano%27s+815+W+Van+Buren+St+Chicago&query_place_id=ChIJD2CpscIsDogRLMsW3tLKnME",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Giordano%27s+815+W+Van+Buren+St+Chicago&query_place_id=ChIJD2CpscIsDogRLMsW3tLKnME"
+  },
+  {
+    "id": "primos-pizza",
+    "name": "Primos Chicago Pizza",
+    "placeId": "ChIJMyxk4zgtDogRr7o5ZDt_MXI",
+    "address": "816 W Van Buren St, Chicago, IL 60607",
+    "lat": 41.876872,
+    "lng": -87.648208,
+    "cuisine": "Pizza",
+    "rating": 4.6,
+    "reviewCount": 495,
+    "priceMin": 10,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [],
+      "mon": [
+        [
+          "08:30",
+          "01:30"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "01:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:30",
+          "01:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:30",
+          "01:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "18:45"
+        ]
+      ],
+      "sat": []
+    },
+    "about": "Pizza by the slice and whole pies near the Loop/UIC.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Primos+Chicago+Pizza+816+W+Van+Buren+St+Chicago&query_place_id=ChIJMyxk4zgtDogRr7o5ZDt_MXI",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Primos+Chicago+Pizza+816+W+Van+Buren+St+Chicago&query_place_id=ChIJMyxk4zgtDogRr7o5ZDt_MXI"
+  },
+  {
+    "id": "bacci-pizza",
+    "name": "Bacci Pizzeria on Taylor Street",
+    "placeId": "ChIJm1Jlh24tDogRURJFPc2Tyw8",
+    "address": "2301 W Taylor St, Chicago, IL 60612",
+    "lat": 41.868867,
+    "lng": -87.683943,
+    "cuisine": "Pizza",
+    "rating": 4.2,
+    "reviewCount": 1226,
+    "priceMin": 5,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "about": "Known for its giant cheap slices; casual counter service.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Bacci+Pizzeria+on+Taylor+Street+2301+W+Taylor+St+Chicago&query_place_id=ChIJm1Jlh24tDogRURJFPc2Tyw8",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bacci+Pizzeria+on+Taylor+Street+2301+W+Taylor+St+Chicago&query_place_id=ChIJm1Jlh24tDogRURJFPc2Tyw8"
+  },
+  {
+    "id": "tufanos",
+    "name": "Tufano's Vernon Park Tap",
+    "placeId": "ChIJYymCJOEsDogRkh7RJpjEk3k",
+    "address": "1073 W Vernon Park Pl, Chicago, IL 60607",
+    "lat": 41.872896,
+    "lng": -87.654041,
+    "cuisine": "Italian",
+    "rating": 4.6,
+    "reviewCount": 1547,
+    "priceMin": 15,
+    "priceMax": 28,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "15:00",
+          "20:45"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "16:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Old-school family-run Italian tavern near campus; cash-friendly classic.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Tufano%27s+Vernon+Park+Tap+1073+W+Vernon+Park+Pl+Chicago&query_place_id=ChIJYymCJOEsDogRkh7RJpjEk3k",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tufano%27s+Vernon+Park+Tap+1073+W+Vernon+Park+Pl+Chicago&query_place_id=ChIJYymCJOEsDogRkh7RJpjEk3k"
+  },
+  {
+    "id": "peanut-park",
+    "name": "Peanut Park Trattoria",
+    "placeId": "ChIJAxhkpqktDogR0L1yKlli5SU",
+    "address": "1359 W Taylor St, Chicago, IL 60607",
+    "lat": 41.86911,
+    "lng": -87.66145,
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "reviewCount": 442,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:45",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:45",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:45",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Cozy Little Italy trattoria with pasta, pizza and Italian classics.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Peanut+Park+Trattoria+1359+W+Taylor+St+Chicago&query_place_id=ChIJAxhkpqktDogR0L1yKlli5SU",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Peanut+Park+Trattoria+1359+W+Taylor+St+Chicago&query_place_id=ChIJAxhkpqktDogR0L1yKlli5SU"
+  },
+  {
+    "id": "rosebud",
+    "name": "Rosebud Taylor Street",
+    "placeId": "ChIJ-yDclxstDogRwpAzpJYGOJw",
+    "address": "1500 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869445,
+    "lng": -87.664275,
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "reviewCount": 1265,
+    "priceMin": 20,
+    "priceMax": 40,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Classic Chicago Italian restaurant with big pasta portions.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Rosebud+Taylor+Street+1500+W+Taylor+St+Chicago&query_place_id=ChIJ-yDclxstDogRwpAzpJYGOJw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosebud+Taylor+Street+1500+W+Taylor+St+Chicago&query_place_id=ChIJ-yDclxstDogRwpAzpJYGOJw"
+  },
+  {
+    "id": "athena",
+    "name": "Athena Greek Restaurant",
+    "placeId": "ChIJNW9nJMMsDogRpGxxNBLo9Ic",
+    "address": "212 S Halsted St #1, Chicago, IL 60661",
+    "lat": 41.878736,
+    "lng": -87.647634,
+    "cuisine": "Greek",
+    "rating": 4.4,
+    "reviewCount": 3586,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Greektown restaurant with a large outdoor garden patio.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Athena+Greek+Restaurant+212+S+Halsted+St+%231+Chicago&query_place_id=ChIJNW9nJMMsDogRpGxxNBLo9Ic",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Athena+Greek+Restaurant+212+S+Halsted+St+%231+Chicago&query_place_id=ChIJNW9nJMMsDogRpGxxNBLo9Ic"
+  },
+  {
+    "id": "nine-muses",
+    "name": "9 Muses Bar & Grill",
+    "placeId": "ChIJ_QQbw8IsDogRM810deNaiss",
+    "address": "315 S Halsted St, Chicago, IL 60661",
+    "lat": 41.877421,
+    "lng": -87.647094,
+    "cuisine": "Greek",
+    "rating": 4.6,
+    "reviewCount": 757,
+    "priceMin": 12,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ]
+    },
+    "about": "Greektown bar and grill with Greek plates and late hours.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=9+Muses+Bar+%26+Grill+315+S+Halsted+St+Chicago&query_place_id=ChIJ_QQbw8IsDogRM810deNaiss",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=9+Muses+Bar+%26+Grill+315+S+Halsted+St+Chicago&query_place_id=ChIJ_QQbw8IsDogRM810deNaiss"
+  },
+  {
+    "id": "mr-greek",
+    "name": "Mr Greek Gyros",
+    "placeId": "ChIJO6tY38IsDogRnC8OWyPCmK0",
+    "address": "234 S Halsted St, Chicago, IL 60661",
+    "lat": 41.878106,
+    "lng": -87.647504,
+    "cuisine": "Greek",
+    "rating": 4.1,
+    "reviewCount": 2575,
+    "priceMin": 8,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "02:00"
+        ]
+      ]
+    },
+    "about": "Late-night Greektown counter for gyros, burgers and fries.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Mr+Greek+Gyros+234+S+Halsted+St+Chicago&query_place_id=ChIJO6tY38IsDogRnC8OWyPCmK0",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mr+Greek+Gyros+234+S+Halsted+St+Chicago&query_place_id=ChIJO6tY38IsDogRnC8OWyPCmK0"
+  },
+  {
+    "id": "semsem",
+    "name": "SemSem on Taylor",
+    "placeId": "ChIJFaUeAwAtDogRNVByhJmavnw",
+    "address": "1201 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869422,
+    "lng": -87.656765,
+    "cuisine": "Mediterranean",
+    "rating": 4.5,
+    "reviewCount": 43,
+    "priceMin": 10,
+    "priceMax": 17,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "New build-your-own bowl and wrap spot with shawarma, falafel and mezza.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=SemSem+on+Taylor+1201+W+Taylor+St+Chicago&query_place_id=ChIJFaUeAwAtDogRNVByhJmavnw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SemSem+on+Taylor+1201+W+Taylor+St+Chicago&query_place_id=ChIJFaUeAwAtDogRNVByhJmavnw"
+  },
+  {
+    "id": "pita-pita",
+    "name": "Pita Pita Mediterranean Grill",
+    "placeId": "ChIJr7o_p-EtDogR1k5B-bf-Tn8",
+    "address": "705 S Seeley Ave, Chicago, IL 60612",
+    "lat": 41.873006,
+    "lng": -87.677367,
+    "cuisine": "Mediterranean",
+    "rating": 4.6,
+    "reviewCount": 754,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [],
+      "mon": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": []
+    },
+    "about": "Medical District grill with shawarma bowls and plates. Halal certificate on display (Zabihah).",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Pita+Pita+Mediterranean+Grill+705+S+Seeley+Ave+Chicago&query_place_id=ChIJr7o_p-EtDogR1k5B-bf-Tn8",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pita+Pita+Mediterranean+Grill+705+S+Seeley+Ave+Chicago&query_place_id=ChIJr7o_p-EtDogR1k5B-bf-Tn8"
+  },
+  {
+    "id": "cira",
+    "name": "Cira",
+    "placeId": "ChIJRdBgBtAsDogRgWN8ceYmgks",
+    "address": "200 N Green St, Chicago, IL 60607",
+    "lat": 41.885825,
+    "lng": -87.648944,
+    "cuisine": "Mediterranean",
+    "rating": 4.5,
+    "reviewCount": 1523,
+    "priceMin": 18,
+    "priceMax": 35,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Mediterranean restaurant and bar in the Hoxton hotel, West Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Cira+200+N+Green+St+Chicago&query_place_id=ChIJRdBgBtAsDogRgWN8ceYmgks",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cira+200+N+Green+St+Chicago&query_place_id=ChIJRdBgBtAsDogRgWN8ceYmgks"
+  },
+  {
+    "id": "aba",
+    "name": "Aba",
+    "placeId": "ChIJHy_uxjQtDogREgbDgcjizn8",
+    "address": "302 N Green St 3rd Floor, Chicago, IL 60607",
+    "lat": 41.887005,
+    "lng": -87.64885,
+    "cuisine": "Mediterranean",
+    "rating": 4.8,
+    "reviewCount": 12056,
+    "priceMin": 20,
+    "priceMax": 40,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "13:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Rooftop Mediterranean restaurant with hummus, mezze and kebabs.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Aba+302+N+Green+St+3rd+Floor+Chicago&query_place_id=ChIJHy_uxjQtDogREgbDgcjizn8",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aba+302+N+Green+St+3rd+Floor+Chicago&query_place_id=ChIJHy_uxjQtDogREgbDgcjizn8"
+  },
+  {
+    "id": "halal-guys",
+    "name": "The Halal Guys",
+    "placeId": "ChIJsYeKwrktDogRRsOABurxNZU",
+    "address": "100 N LaSalle St, Chicago, IL 60602",
+    "lat": 41.883467,
+    "lng": -87.632621,
+    "cuisine": "Middle Eastern",
+    "rating": 4.7,
+    "reviewCount": 107,
+    "priceMin": 10,
+    "priceMax": 15,
+    "dietary": {
+      "halal": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Halal platters of chicken, gyro or falafel over rice with white sauce.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=The+Halal+Guys+100+N+LaSalle+St+Chicago&query_place_id=ChIJsYeKwrktDogRRsOABurxNZU",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Halal+Guys+100+N+LaSalle+St+Chicago&query_place_id=ChIJsYeKwrktDogRRsOABurxNZU"
+  },
+  {
+    "id": "shailys-rasoi",
+    "name": "Shaily's Rasoi",
+    "placeId": "ChIJI0LDMv0tDogRFMvFQNrhOoY",
+    "address": "400 S Financial Pl suite C, Chicago, IL 60605",
+    "lat": 41.876566,
+    "lng": -87.633223,
+    "cuisine": "Indian",
+    "rating": 4.9,
+    "reviewCount": 596,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [],
+      "mon": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "13:00",
+          "19:30"
+        ]
+      ]
+    },
+    "about": "Vegetarian Indian kitchen in the Loop with thalis, curries and chaat.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Shaily%27s+Rasoi+400+S+Financial+Pl+suite+C+Chicago&query_place_id=ChIJI0LDMv0tDogRFMvFQNrhOoY",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shaily%27s+Rasoi+400+S+Financial+Pl+suite+C+Chicago&query_place_id=ChIJI0LDMv0tDogRFMvFQNrhOoY"
+  },
+  {
+    "id": "chicago-curry-house",
+    "name": "Chicago Curry House",
+    "placeId": "ChIJNZxqVpcsDogRBLh1C2qrrVI",
+    "address": "899 S Plymouth Ct, Chicago, IL 60605",
+    "lat": 41.870734,
+    "lng": -87.628397,
+    "cuisine": "Indian",
+    "rating": 4.5,
+    "reviewCount": 3048,
+    "priceMin": 15,
+    "priceMax": 28,
+    "dietary": {
+      "halal": true,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Indian and Nepali food with a lunch buffet. Serves halal chicken and lamb (restaurant and Zabihah).",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Chicago+Curry+House+899+S+Plymouth+Ct+Chicago&query_place_id=ChIJNZxqVpcsDogRBLh1C2qrrVI",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chicago+Curry+House+899+S+Plymouth+Ct+Chicago&query_place_id=ChIJNZxqVpcsDogRBLh1C2qrrVI"
+  },
+  {
+    "id": "maharaj",
+    "name": "Maharaj Indian Grill",
+    "placeId": "ChIJfZJhgDstDogRTXB7jKZ79_c",
+    "address": "333 S State St, 8 E Van Buren St Unit C13, Chicago, IL 60604",
+    "lat": 41.877079,
+    "lng": -87.627206,
+    "cuisine": "Indian",
+    "rating": 4.5,
+    "reviewCount": 3424,
+    "priceMin": 14,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    "about": "Indian grill under the State St 'L' with tandoori, curries and vegan options.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Maharaj+Indian+Grill+333+S+State+St+Chicago&query_place_id=ChIJfZJhgDstDogRTXB7jKZ79_c",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maharaj+Indian+Grill+333+S+State+St+Chicago&query_place_id=ChIJfZJhgDstDogRTXB7jKZ79_c"
+  },
+  {
+    "id": "mela",
+    "name": "Mela",
+    "placeId": "ChIJB2-e2a0tDogRGSagAFXzHB8",
+    "address": "162 N Franklin St, Chicago, IL 60606",
+    "lat": 41.884965,
+    "lng": -87.635653,
+    "cuisine": "Indian",
+    "rating": 4.9,
+    "reviewCount": 713,
+    "priceMin": 12,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Fast-casual modern Indian bowls and wraps in the Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Mela+162+N+Franklin+St+Chicago&query_place_id=ChIJB2-e2a0tDogRGSagAFXzHB8",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mela+162+N+Franklin+St+Chicago&query_place_id=ChIJB2-e2a0tDogRGSagAFXzHB8"
+  },
+  {
+    "id": "quesabirria-jalisco",
+    "name": "QuesaBirria Jalisco",
+    "placeId": "ChIJe-XHyHwtDogRUZiww0tON24",
+    "address": "1314 W 18th St, Chicago, IL 60608",
+    "lat": 41.857995,
+    "lng": -87.659548,
+    "cuisine": "Mexican",
+    "rating": 4.8,
+    "reviewCount": 2316,
+    "priceMin": 8,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "19:30"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "11:30",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "20:00"
+        ]
+      ]
+    },
+    "about": "Pilsen spot for quesabirria tacos and consommé.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=QuesaBirria+Jalisco+1314+W+18th+St+Chicago&query_place_id=ChIJe-XHyHwtDogRUZiww0tON24",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=QuesaBirria+Jalisco+1314+W+18th+St+Chicago&query_place_id=ChIJe-XHyHwtDogRUZiww0tON24"
+  },
+  {
+    "id": "rubis-tacos",
+    "name": "Rubi's Tacos",
+    "placeId": "ChIJ39uAbDYtDogRAiKm_vaMFS0",
+    "address": "1316 W 18th St, Chicago, IL 60608",
+    "lat": 41.858099,
+    "lng": -87.659634,
+    "cuisine": "Mexican",
+    "rating": 4.5,
+    "reviewCount": 672,
+    "priceMin": 6,
+    "priceMax": 12,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "18:00"
+        ]
+      ]
+    },
+    "about": "Pilsen taqueria with handmade tortillas.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Rubi%27s+Tacos+1316+W+18th+St+Chicago&query_place_id=ChIJ39uAbDYtDogRAiKm_vaMFS0",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rubi%27s+Tacos+1316+W+18th+St+Chicago&query_place_id=ChIJ39uAbDYtDogRAiKm_vaMFS0"
+  },
+  {
+    "id": "los-comales",
+    "name": "Taqueria Los Comales",
+    "placeId": "ChIJ-WJkpwctDogRlLJJzspf9CM",
+    "address": "1544 W 18th St, Chicago, IL 60608",
+    "lat": 41.857978,
+    "lng": -87.665539,
+    "cuisine": "Mexican",
+    "rating": 4.3,
+    "reviewCount": 3820,
+    "priceMin": 8,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "08:00",
+          "01:00"
+        ]
+      ],
+      "mon": [
+        [
+          "08:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "01:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "01:00"
+        ]
+      ]
+    },
+    "about": "Long-running Pilsen taqueria with tacos, tortas and burritos.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Taqueria+Los+Comales+1544+W+18th+St+Chicago&query_place_id=ChIJ-WJkpwctDogRlLJJzspf9CM",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taqueria+Los+Comales+1544+W+18th+St+Chicago&query_place_id=ChIJ-WJkpwctDogRlLJJzspf9CM"
+  },
+  {
+    "id": "canton-regio",
+    "name": "Cantón Regio",
+    "placeId": "ChIJf09jPQctDogRk0TrHat3QJs",
+    "address": "1510 W 18th St, Chicago, IL 60608",
+    "lat": 41.858011,
+    "lng": -87.664259,
+    "cuisine": "Mexican",
+    "rating": 4.5,
+    "reviewCount": 3874,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "tue": [],
+      "wed": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "14:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Monterrey-style Mexican steakhouse in Pilsen known for arrachera and cabrito.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Cant%C3%B3n+Regio+1510+W+18th+St+Chicago&query_place_id=ChIJf09jPQctDogRk0TrHat3QJs",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cant%C3%B3n+Regio+1510+W+18th+St+Chicago&query_place_id=ChIJf09jPQctDogRk0TrHat3QJs"
+  },
+  {
+    "id": "pochos",
+    "name": "Pochos",
+    "placeId": "ChIJ2XKpwkUtDogRpPDruKKlcAA",
+    "address": "1727 W 18th St, Chicago, IL 60608",
+    "lat": 41.857548,
+    "lng": -87.669754,
+    "cuisine": "Mexican",
+    "rating": 4.6,
+    "reviewCount": 735,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "mon": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ]
+    },
+    "about": "Pilsen Mexican brunch spot with chilaquiles and tacos.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Pochos+1727+W+18th+St+Chicago&query_place_id=ChIJ2XKpwkUtDogRpPDruKKlcAA",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pochos+1727+W+18th+St+Chicago&query_place_id=ChIJ2XKpwkUtDogRpPDruKKlcAA"
+  },
+  {
+    "id": "penelopes-pilsen",
+    "name": "Penelope's Vegan Taqueria",
+    "placeId": "ChIJlyS4iKUtDogRC5kftAJDq8s",
+    "address": "1165 W 18th St, Chicago, IL 60608",
+    "lat": 41.857799,
+    "lng": -87.655721,
+    "cuisine": "Mexican",
+    "rating": 4.5,
+    "reviewCount": 119,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": true
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "wed": [],
+      "thu": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "All-vegan taqueria in Pilsen with plant-based tacos and burritos.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Penelope%27s+Vegan+Taqueria+1165+W+18th+St+Chicago&query_place_id=ChIJlyS4iKUtDogRC5kftAJDq8s",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Penelope%27s+Vegan+Taqueria+1165+W+18th+St+Chicago&query_place_id=ChIJlyS4iKUtDogRC5kftAJDq8s"
+  },
+  {
+    "id": "tacombi",
+    "name": "Tacombi",
+    "placeId": "ChIJY3zOPy8tDogR9JpAbCOy-Es",
+    "address": "126 N Peoria St, Chicago, IL 60607",
+    "lat": 41.883925,
+    "lng": -87.650121,
+    "cuisine": "Mexican",
+    "rating": 4.5,
+    "reviewCount": 1240,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Mexico City-style taqueria on Peoria St in Fulton Market.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Tacombi+126+N+Peoria+St+Chicago&query_place_id=ChIJY3zOPy8tDogR9JpAbCOy-Es",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tacombi+126+N+Peoria+St+Chicago&query_place_id=ChIJY3zOPy8tDogR9JpAbCOy-Es"
+  },
+  {
+    "id": "velvet-taco",
+    "name": "Velvet Taco",
+    "placeId": "ChIJx5UGa3stDogRGSJ-HKRXnsU",
+    "address": "910 W Randolph St, Chicago, IL 60607",
+    "lat": 41.884643,
+    "lng": -87.650367,
+    "cuisine": "Mexican",
+    "rating": 4.5,
+    "reviewCount": 1263,
+    "priceMin": 8,
+    "priceMax": 16,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:30",
+          "23:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:30",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "04:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "04:00"
+        ]
+      ]
+    },
+    "about": "Creative tacos (some vegetarian) open late on Randolph St.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Velvet+Taco+910+W+Randolph+St+Chicago&query_place_id=ChIJx5UGa3stDogRGSJ-HKRXnsU",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Velvet+Taco+910+W+Randolph+St+Chicago&query_place_id=ChIJx5UGa3stDogRGSJ-HKRXnsU"
+  },
+  {
+    "id": "tamashii-ramen",
+    "name": "Tamashii Ramen",
+    "placeId": "ChIJr2WiS7otDogRJ4Lmj-vb95w",
+    "address": "810 W Jackson Blvd, Chicago, IL 60607",
+    "lat": 41.878174,
+    "lng": -87.647804,
+    "cuisine": "Japanese",
+    "rating": 4.5,
+    "reviewCount": 323,
+    "priceMin": 14,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Ramen shop on Jackson Blvd with tonkotsu and veggie ramen.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Tamashii+Ramen+810+W+Jackson+Blvd+Chicago&query_place_id=ChIJr2WiS7otDogRJ4Lmj-vb95w",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tamashii+Ramen+810+W+Jackson+Blvd+Chicago&query_place_id=ChIJr2WiS7otDogRJ4Lmj-vb95w"
+  },
+  {
+    "id": "high-five-ramen",
+    "name": "High Five Ramen",
+    "placeId": "ChIJFwWv0NosDogRhfoCeskZOu4",
+    "address": "112 N Green St, Chicago, IL 60607",
+    "lat": 41.883684,
+    "lng": -87.648766,
+    "cuisine": "Japanese",
+    "rating": 4.5,
+    "reviewCount": 1429,
+    "priceMin": 15,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "mon": [
+        [
+          "16:00",
+          "22:30"
+        ]
+      ],
+      "tue": [
+        [
+          "16:00",
+          "22:30"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "22:30"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "22:30"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Tiny, very spicy basement ramen bar under Green Street Smoked Meats.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=High+Five+Ramen+112+N+Green+St+Chicago&query_place_id=ChIJFwWv0NosDogRhfoCeskZOu4",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=High+Five+Ramen+112+N+Green+St+Chicago&query_place_id=ChIJFwWv0NosDogRhfoCeskZOu4"
+  },
+  {
+    "id": "ramen-san",
+    "name": "RAMEN-SAN",
+    "placeId": "ChIJiaODD5EtDogRMD2u1Sn_YVY",
+    "address": "219 N Green St, Chicago, IL 60607",
+    "lat": 41.886313,
+    "lng": -87.648509,
+    "cuisine": "Japanese",
+    "rating": 4.8,
+    "reviewCount": 8056,
+    "priceMin": 14,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "about": "Lively ramen and whisky bar on Green St.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=RAMEN-SAN+219+N+Green+St+Chicago&query_place_id=ChIJiaODD5EtDogRMD2u1Sn_YVY",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RAMEN-SAN+219+N+Green+St+Chicago&query_place_id=ChIJiaODD5EtDogRMD2u1Sn_YVY"
+  },
+  {
+    "id": "tanoshii",
+    "name": "Tanoshii Sushi",
+    "placeId": "ChIJrQeRbsUsDogR18xrTa6RRvQ",
+    "address": "720 W Randolph St, Chicago, IL 60661",
+    "lat": 41.884637,
+    "lng": -87.646653,
+    "cuisine": "Japanese",
+    "rating": 4.6,
+    "reviewCount": 491,
+    "priceMin": 18,
+    "priceMax": 40,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "16:30",
+          "21:45"
+        ]
+      ],
+      "mon": [
+        [
+          "16:30",
+          "21:45"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "14:30"
+        ],
+        [
+          "16:30",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:30",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "16:30",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Sushi restaurant on Randolph known for chef's-choice 'Mike's Way' rolls.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Tanoshii+Sushi+720+W+Randolph+St+Chicago&query_place_id=ChIJrQeRbsUsDogR18xrTa6RRvQ",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanoshii+Sushi+720+W+Randolph+St+Chicago&query_place_id=ChIJrQeRbsUsDogR18xrTa6RRvQ"
+  },
+  {
+    "id": "ryota",
+    "name": "Ryota",
+    "placeId": "ChIJx7O3pQQtDogRTU9HVtahGq4",
+    "address": "1131 W Madison St, Chicago, IL 60607",
+    "lat": 41.881523,
+    "lng": -87.655536,
+    "cuisine": "Japanese",
+    "rating": 4.7,
+    "reviewCount": 474,
+    "priceMin": 18,
+    "priceMax": 35,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ],
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ]
+    },
+    "about": "Japanese restaurant on Madison with sushi and small plates.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Ryota+1131+W+Madison+St+Chicago&query_place_id=ChIJx7O3pQQtDogRTU9HVtahGq4",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ryota+1131+W+Madison+St+Chicago&query_place_id=ChIJx7O3pQQtDogRTU9HVtahGq4"
+  },
+  {
+    "id": "sangs-kitchen",
+    "name": "Sang's Kitchen",
+    "placeId": "ChIJq6pqRsIsDogRYMWlt61tQPI",
+    "address": "711 W Jackson Blvd, Chicago, IL 60661",
+    "lat": 41.877859,
+    "lng": -87.64458,
+    "cuisine": "Korean",
+    "rating": 4.5,
+    "reviewCount": 171,
+    "priceMin": 12,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "mon": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "19:30"
+        ]
+      ]
+    },
+    "about": "Small Korean kitchen near Greektown with bibimbap and Korean comfort food.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Sang%27s+Kitchen+711+W+Jackson+Blvd+Chicago&query_place_id=ChIJq6pqRsIsDogRYMWlt61tQPI",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sang%27s+Kitchen+711+W+Jackson+Blvd+Chicago&query_place_id=ChIJq6pqRsIsDogRYMWlt61tQPI"
+  },
+  {
+    "id": "ahjoomahs-apron",
+    "name": "Ahjoomah's Apron Korean Restaurant",
+    "placeId": "ChIJFcQ0M2IsDogREvlQZpYSqHc",
+    "address": "218 W Cermak Rd, Chicago, IL 60616",
+    "lat": 41.853016,
+    "lng": -87.632606,
+    "cuisine": "Korean",
+    "rating": 4.3,
+    "reviewCount": 1538,
+    "priceMin": 14,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Chinatown Korean restaurant with bibimbap, stews and free banchan.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Ahjoomah%27s+Apron+Korean+Restaurant+218+W+Cermak+Rd+Chicago&query_place_id=ChIJFcQ0M2IsDogREvlQZpYSqHc",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ahjoomah%27s+Apron+Korean+Restaurant+218+W+Cermak+Rd+Chicago&query_place_id=ChIJFcQ0M2IsDogREvlQZpYSqHc"
+  },
+  {
+    "id": "cm-chicken",
+    "name": "CM Korean Fried Chicken",
+    "placeId": "ChIJRZVGa_ktDogRYUlUVqv1WaY",
+    "address": "2105 S Jefferson St #1FL, Chicago, IL 60616",
+    "lat": 41.853942,
+    "lng": -87.641589,
+    "cuisine": "Korean",
+    "rating": 4.7,
+    "reviewCount": 239,
+    "priceMin": 14,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "wed": [],
+      "thu": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Korean fried chicken in Chinatown.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=CM+Korean+Fried+Chicken+2105+S+Jefferson+St+%231FL+Chicago&query_place_id=ChIJRZVGa_ktDogRYUlUVqv1WaY",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CM+Korean+Fried+Chicken+2105+S+Jefferson+St+%231FL+Chicago&query_place_id=ChIJRZVGa_ktDogRYUlUVqv1WaY"
+  },
+  {
+    "id": "bonchon",
+    "name": "Bonchon",
+    "placeId": "ChIJbeU4mI8tDogRLwgldZC7UQw",
+    "address": "2163 S China Pl #1f, Chicago, IL 60616",
+    "lat": 41.853666,
+    "lng": -87.634846,
+    "cuisine": "Korean",
+    "rating": 4.4,
+    "reviewCount": 1297,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    "about": "Korean fried chicken chain in Chinatown Square.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Bonchon+2163+S+China+Pl+%231f+Chicago&query_place_id=ChIJbeU4mI8tDogRLwgldZC7UQw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bonchon+2163+S+China+Pl+%231f+Chicago&query_place_id=ChIJbeU4mI8tDogRLwgldZC7UQw"
+  },
+  {
+    "id": "shinhwa",
+    "name": "Shinhwa Korean Steakhouse",
+    "placeId": "ChIJ-emTlJwtDogRCEt6gAthZRs",
+    "address": "2407 S Wentworth Ave, Chicago, IL 60616",
+    "lat": 41.848895,
+    "lng": -87.631633,
+    "cuisine": "Korean",
+    "rating": 4.8,
+    "reviewCount": 3607,
+    "priceMin": 30,
+    "priceMax": 45,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Korean BBQ grill-at-your-table steakhouse in Chinatown.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Shinhwa+Korean+Steakhouse+2407+S+Wentworth+Ave+Chicago&query_place_id=ChIJ-emTlJwtDogRCEt6gAthZRs",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinhwa+Korean+Steakhouse+2407+S+Wentworth+Ave+Chicago&query_place_id=ChIJ-emTlJwtDogRCEt6gAthZRs"
+  },
+  {
+    "id": "qing-xiang-yuan",
+    "name": "Qing Xiang Yuan Dumplings",
+    "placeId": "ChIJMaWLcmIsDogR7d-87VAKkbQ",
+    "address": "2002 S Wentworth Ave #103, Chicago, IL 60616",
+    "lat": 41.855171,
+    "lng": -87.631989,
+    "cuisine": "Chinese",
+    "rating": 4.6,
+    "reviewCount": 3477,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Handmade dumplings with many fillings, in Chinatown.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Qing+Xiang+Yuan+Dumplings+2002+S+Wentworth+Ave+%23103+Chicago&query_place_id=ChIJMaWLcmIsDogR7d-87VAKkbQ",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Qing+Xiang+Yuan+Dumplings+2002+S+Wentworth+Ave+%23103+Chicago&query_place_id=ChIJMaWLcmIsDogR7d-87VAKkbQ"
+  },
+  {
+    "id": "minghin",
+    "name": "MingHin Cuisine",
+    "placeId": "ChIJe19TdGEsDogRnqHzxT0P3PU",
+    "address": "2168 S Archer Ave, Chicago, IL 60616",
+    "lat": 41.853323,
+    "lng": -87.634823,
+    "cuisine": "Chinese",
+    "rating": 4.3,
+    "reviewCount": 8910,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "08:00",
+          "24:00"
+        ]
+      ],
+      "mon": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "24:00"
+        ]
+      ]
+    },
+    "about": "Big Cantonese restaurant with dim sum all day.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=MingHin+Cuisine+2168+S+Archer+Ave+Chicago&query_place_id=ChIJe19TdGEsDogRnqHzxT0P3PU",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MingHin+Cuisine+2168+S+Archer+Ave+Chicago&query_place_id=ChIJe19TdGEsDogRnqHzxT0P3PU"
+  },
+  {
+    "id": "legend-dumpling",
+    "name": "Legend Dumpling + Bao",
+    "placeId": "ChIJjTb9ZKAtDogRLcQbVsH_Ogw",
+    "address": "2243 S Wentworth Ave, Chicago, IL 60616",
+    "lat": 41.85166,
+    "lng": -87.631824,
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "reviewCount": 379,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Dumplings, bao and noodles on Wentworth Ave.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Legend+Dumpling+%2B+Bao+2243+S+Wentworth+Ave+Chicago&query_place_id=ChIJjTb9ZKAtDogRLcQbVsH_Ogw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Legend+Dumpling+%2B+Bao+2243+S+Wentworth+Ave+Chicago&query_place_id=ChIJjTb9ZKAtDogRLcQbVsH_Ogw"
+  },
+  {
+    "id": "hello-jasmine",
+    "name": "Hello Jasmine",
+    "placeId": "ChIJhWJM8_UtDogRxb9RfF0IwKs",
+    "address": "2026 S Clark St Unit c, Chicago, IL 60616",
+    "lat": 41.854548,
+    "lng": -87.630304,
+    "cuisine": "Taiwanese",
+    "rating": 4.6,
+    "reviewCount": 1041,
+    "priceMin": 8,
+    "priceMax": 15,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "20:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "20:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "20:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "20:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Taiwanese snacks, rice bowls and bubble tea in Chinatown.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Hello+Jasmine+2026+S+Clark+St+Unit+c+Chicago&query_place_id=ChIJhWJM8_UtDogRxb9RfF0IwKs",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hello+Jasmine+2026+S+Clark+St+Unit+c+Chicago&query_place_id=ChIJhWJM8_UtDogRxb9RfF0IwKs"
+  },
+  {
+    "id": "siam-thai",
+    "name": "Siam Thai Eatery Chicago",
+    "placeId": "ChIJxSdlqaEtDogROTM1kPxkHsQ",
+    "address": "1329 S Michigan Ave, Chicago, IL 60605",
+    "lat": 41.864947,
+    "lng": -87.623921,
+    "cuisine": "Thai",
+    "rating": 4.3,
+    "reviewCount": 436,
+    "priceMin": 13,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    "about": "South Loop Thai restaurant with curries and noodles.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Siam+Thai+Eatery+Chicago+1329+S+Michigan+Ave+Chicago&query_place_id=ChIJxSdlqaEtDogROTM1kPxkHsQ",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Siam+Thai+Eatery+Chicago+1329+S+Michigan+Ave+Chicago&query_place_id=ChIJxSdlqaEtDogROTM1kPxkHsQ"
+  },
+  {
+    "id": "thai-spoon",
+    "name": "Thai Spoon and Sushi",
+    "placeId": "ChIJdxokPaAtDogRwy7RMkjsfM0",
+    "address": "601 S Wabash Ave, Chicago, IL 60605",
+    "lat": 41.874282,
+    "lng": -87.625755,
+    "cuisine": "Thai",
+    "rating": 4.2,
+    "reviewCount": 763,
+    "priceMin": 11,
+    "priceMax": 20,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "21:15"
+        ]
+      ]
+    },
+    "about": "South Loop Thai and sushi spot, budget-friendly.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Thai+Spoon+and+Sushi+601+S+Wabash+Ave+Chicago&query_place_id=ChIJdxokPaAtDogRwy7RMkjsfM0",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thai+Spoon+and+Sushi+601+S+Wabash+Ave+Chicago&query_place_id=ChIJdxokPaAtDogRwy7RMkjsfM0"
+  },
+  {
+    "id": "amarit",
+    "name": "Amarit Thai and Sushi",
+    "placeId": "ChIJS1pmk5csDogRliHY-TThIvE",
+    "address": "600 S Dearborn St, Chicago, IL 60605",
+    "lat": 41.87425,
+    "lng": -87.629409,
+    "cuisine": "Thai",
+    "rating": 4.2,
+    "reviewCount": 623,
+    "priceMin": 13,
+    "priceMax": 24,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:30",
+          "20:55"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "20:55"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "20:55"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "20:55"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Thai and sushi in the South Loop near Dearborn Park.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Amarit+Thai+and+Sushi+600+S+Dearborn+St+Chicago&query_place_id=ChIJS1pmk5csDogRliHY-TThIvE",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarit+Thai+and+Sushi+600+S+Dearborn+St+Chicago&query_place_id=ChIJS1pmk5csDogRliHY-TThIvE"
+  },
+  {
+    "id": "lotus-banh-mi",
+    "name": "Lotus Banh Mi",
+    "placeId": "ChIJS50MPPAsDogRjcpj_xpELFc",
+    "address": "719 W Maxwell St, Chicago, IL 60607",
+    "lat": 41.864595,
+    "lng": -87.645895,
+    "cuisine": "Vietnamese",
+    "rating": 4.6,
+    "reviewCount": 499,
+    "priceMin": 8,
+    "priceMax": 14,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "20:00"
+        ]
+      ]
+    },
+    "about": "Banh mi sandwiches, pho and bubble tea next to campus.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Lotus+Banh+Mi+719+W+Maxwell+St+Chicago&query_place_id=ChIJS50MPPAsDogRjcpj_xpELFc",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lotus+Banh+Mi+719+W+Maxwell+St+Chicago&query_place_id=ChIJS50MPPAsDogRjcpj_xpELFc"
+  },
+  {
+    "id": "mk-noodle",
+    "name": "MK Noodle",
+    "placeId": "ChIJCa9KtHgtDogRtGGupKzSerA",
+    "address": "1220 W Taylor St, Chicago, IL 60607",
+    "lat": 41.869585,
+    "lng": -87.65755,
+    "cuisine": "Vietnamese",
+    "rating": 4.4,
+    "reviewCount": 109,
+    "priceMin": 11,
+    "priceMax": 17,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Vietnamese noodle and pho shop on Taylor Street.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=MK+Noodle+1220+W+Taylor+St+Chicago&query_place_id=ChIJCa9KtHgtDogRtGGupKzSerA",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MK+Noodle+1220+W+Taylor+St+Chicago&query_place_id=ChIJCa9KtHgtDogRtGGupKzSerA"
+  },
+  {
+    "id": "banh-mi-city",
+    "name": "Banh Mi City",
+    "placeId": "ChIJVUCxaIktDogR-pW_oCUS3dA",
+    "address": "1518 W 18th St, Chicago, IL 60608",
+    "lat": 41.858006,
+    "lng": -87.664567,
+    "cuisine": "Vietnamese",
+    "rating": 4.6,
+    "reviewCount": 285,
+    "priceMin": 8,
+    "priceMax": 14,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Pilsen banh mi and Vietnamese street-food shop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+City+1518+W+18th+St+Chicago&query_place_id=ChIJVUCxaIktDogR-pW_oCUS3dA",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+City+1518+W+18th+St+Chicago&query_place_id=ChIJVUCxaIktDogR-pW_oCUS3dA"
+  },
+  {
+    "id": "the-noodle",
+    "name": "The Noodle Vietnamese & Thai Cuisine",
+    "placeId": "ChIJPVTtbGQsDogR25k8djgFMdM",
+    "address": "2336 S Wentworth Ave, Chicago, IL 60616",
+    "lat": 41.849842,
+    "lng": -87.632259,
+    "cuisine": "Vietnamese",
+    "rating": 4.2,
+    "reviewCount": 1183,
+    "priceMin": 10,
+    "priceMax": 16,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Chinatown pho, vermicelli and Thai dishes.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=The+Noodle+Vietnamese+%26+Thai+Cuisine+2336+S+Wentworth+Ave+Chicago&query_place_id=ChIJPVTtbGQsDogR25k8djgFMdM",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Noodle+Vietnamese+%26+Thai+Cuisine+2336+S+Wentworth+Ave+Chicago&query_place_id=ChIJPVTtbGQsDogR25k8djgFMdM"
+  },
+  {
+    "id": "green-street-smoked",
+    "name": "Green Street Smoked Meats",
+    "placeId": "ChIJg-wR2tosDogRxibEiu_r74A",
+    "address": "112 N Green St, Chicago, IL 60607",
+    "lat": 41.883658,
+    "lng": -87.648908,
+    "cuisine": "BBQ",
+    "rating": 4.7,
+    "reviewCount": 5359,
+    "priceMin": 15,
+    "priceMax": 30,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Texas-style BBQ in a rustic warehouse in the West Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Green+Street+Smoked+Meats+112+N+Green+St+Chicago&query_place_id=ChIJg-wR2tosDogRxibEiu_r74A",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Green+Street+Smoked+Meats+112+N+Green+St+Chicago&query_place_id=ChIJg-wR2tosDogRxibEiu_r74A"
+  },
+  {
+    "id": "soul-and-smoke",
+    "name": "Soul & Smoke",
+    "placeId": "ChIJQwFSdNctDogR6YFKBQkf-gU",
+    "address": "Food Court, 500 W Madison St Fl 1, Chicago, IL 60661",
+    "lat": 41.881999,
+    "lng": -87.640648,
+    "cuisine": "BBQ",
+    "rating": 4.2,
+    "reviewCount": 200,
+    "priceMin": 14,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "BBQ and Southern soul food counter in a West Loop food court.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Soul+%26+Smoke+Food+Court+Chicago&query_place_id=ChIJQwFSdNctDogR6YFKBQkf-gU",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soul+%26+Smoke+Food+Court+Chicago&query_place_id=ChIJQwFSdNctDogR6YFKBQkf-gU"
+  },
+  {
+    "id": "bub-city",
+    "name": "Bub City",
+    "placeId": "ChIJMaurKrIsDogRfzxokqjCMys",
+    "address": "435 N Clark St, Chicago, IL 60654",
+    "lat": 41.890252,
+    "lng": -87.630893,
+    "cuisine": "BBQ",
+    "rating": 4.5,
+    "reviewCount": 4733,
+    "priceMin": 18,
+    "priceMax": 35,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "14:00"
+        ],
+        [
+          "20:30",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "02:00"
+        ]
+      ]
+    },
+    "about": "Country bar and BBQ with live music in River North.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Bub+City+435+N+Clark+St+Chicago&query_place_id=ChIJMaurKrIsDogRfzxokqjCMys",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bub+City+435+N+Clark+St+Chicago&query_place_id=ChIJMaurKrIsDogRfzxokqjCMys"
+  },
+  {
+    "id": "l-station",
+    "name": "The L Station",
+    "placeId": "ChIJDQ2ZfpMtDogR93yPZkwW-Nk",
+    "address": "186 N Wells St, Chicago, IL 60606",
+    "lat": 41.885338,
+    "lng": -87.634161,
+    "cuisine": "Soul Food",
+    "rating": 4.4,
+    "reviewCount": 1644,
+    "priceMin": 12,
+    "priceMax": 22,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "23:00"
+        ]
+      ]
+    },
+    "about": "Wings and soul food near the Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=The+L+Station+186+N+Wells+St+Chicago&query_place_id=ChIJDQ2ZfpMtDogR93yPZkwW-Nk",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+L+Station+186+N+Wells+St+Chicago&query_place_id=ChIJDQ2ZfpMtDogR93yPZkwW-Nk"
+  },
+  {
+    "id": "soul-vibez",
+    "name": "Soul Vibez Signature",
+    "placeId": "ChIJBXSQFGAtDogRw1ArBt9BLlw",
+    "address": "431 N Wells St, Chicago, IL 60654",
+    "lat": 41.890142,
+    "lng": -87.633732,
+    "cuisine": "Soul Food",
+    "rating": 4.9,
+    "reviewCount": 4318,
+    "priceMin": 15,
+    "priceMax": 28,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "13:00",
+          "21:00"
+        ]
+      ]
+    },
+    "about": "Popular soul food spot known for its wings, mac and cheese and seafood.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Soul+Vibez+Signature+431+N+Wells+St+Chicago&query_place_id=ChIJBXSQFGAtDogRw1ArBt9BLlw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soul+Vibez+Signature+431+N+Wells+St+Chicago&query_place_id=ChIJBXSQFGAtDogRw1ArBt9BLlw"
+  },
+  {
+    "id": "madison-crab",
+    "name": "Madison Crab House",
+    "placeId": "ChIJb-3GT9ksDogR8u3gyGscXDY",
+    "address": "1045 W Madison St, Chicago, IL 60607",
+    "lat": 41.881547,
+    "lng": -87.653858,
+    "cuisine": "Seafood",
+    "rating": 4.2,
+    "reviewCount": 529,
+    "priceMin": 25,
+    "priceMax": 45,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "13:00",
+          "20:00"
+        ]
+      ],
+      "mon": [
+        [
+          "12:30",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:30",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:30",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:30",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Cajun seafood boils and crab in the West Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Madison+Crab+House+1045+W+Madison+St+Chicago&query_place_id=ChIJb-3GT9ksDogR8u3gyGscXDY",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Madison+Crab+House+1045+W+Madison+St+Chicago&query_place_id=ChIJb-3GT9ksDogR8u3gyGscXDY"
+  },
+  {
+    "id": "lowcountry",
+    "name": "Lowcountry South Loop",
+    "placeId": "ChIJiTdwrJssDogR_W1qoTWG_eA",
+    "address": "1132 S Wabash Ave, Chicago, IL 60605",
+    "lat": 41.868197,
+    "lng": -87.626331,
+    "cuisine": "Seafood",
+    "rating": 4.4,
+    "reviewCount": 2729,
+    "priceMin": 25,
+    "priceMax": 45,
+    "dietary": {
+      "halal": false,
+      "vegetarian": false,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "16:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Cajun-style seafood boils by the pound in the South Loop.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Lowcountry+South+Loop+1132+S+Wabash+Ave+Chicago&query_place_id=ChIJiTdwrJssDogR_W1qoTWG_eA",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lowcountry+South+Loop+1132+S+Wabash+Ave+Chicago&query_place_id=ChIJiTdwrJssDogR_W1qoTWG_eA"
+  },
+  {
+    "id": "wentworth-seafood",
+    "name": "Wentworth Seafood House",
+    "placeId": "ChIJYYo9vWMsDogR1xQ6eaSVPGw",
+    "address": "2229 S Wentworth Ave, Chicago, IL 60616",
+    "lat": 41.851979,
+    "lng": -87.631856,
+    "cuisine": "Seafood",
+    "rating": 4.6,
+    "reviewCount": 643,
+    "priceMin": 12,
+    "priceMax": 25,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ],
+      "mon": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ],
+      "wed": [],
+      "thu": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "21:30"
+        ]
+      ]
+    },
+    "about": "Chinatown Cantonese seafood restaurant.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Wentworth+Seafood+House+2229+S+Wentworth+Ave+Chicago&query_place_id=ChIJYYo9vWMsDogR1xQ6eaSVPGw",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wentworth+Seafood+House+2229+S+Wentworth+Ave+Chicago&query_place_id=ChIJYYo9vWMsDogR1xQ6eaSVPGw"
+  },
+  {
+    "id": "jerk",
+    "name": "Jerk Jamaican Barbecue",
+    "placeId": "ChIJF2sW16wtDogRi8_3XszA1jE",
+    "address": "811 W Chicago Ave, Chicago, IL 60642",
+    "lat": 41.896223,
+    "lng": -87.648299,
+    "cuisine": "Caribbean",
+    "rating": 4.3,
+    "reviewCount": 1546,
+    "priceMin": 10,
+    "priceMax": 18,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [],
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "about": "Jamaican jerk chicken, rice and peas and plantains.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Jerk+Jamaican+Barbecue+811+W+Chicago+Ave+Chicago&query_place_id=ChIJF2sW16wtDogRi8_3XszA1jE",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jerk+Jamaican+Barbecue+811+W+Chicago+Ave+Chicago&query_place_id=ChIJF2sW16wtDogRi8_3XszA1jE"
+  },
+  {
+    "id": "havana-grill",
+    "name": "Havana Grill",
+    "placeId": "ChIJDcSPcLEsDogRPBm6rx13VtY",
+    "address": "412 N Clark St, Chicago, IL 60654",
+    "lat": 41.889655,
+    "lng": -87.631273,
+    "cuisine": "Latin American",
+    "rating": 4.5,
+    "reviewCount": 2405,
+    "priceMin": 15,
+    "priceMax": 28,
+    "dietary": {
+      "halal": false,
+      "vegetarian": true,
+      "vegan": false
+    },
+    "hours": {
+      "sun": [
+        [
+          "11:30",
+          "21:00"
+        ]
+      ],
+      "mon": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "03:00"
+        ]
+      ]
+    },
+    "about": "Cuban restaurant with ropa vieja, Cuban sandwiches and live music.",
+    "menu": [],
+    "menuApprox": true,
+    "menuUrl": "https://www.google.com/maps/search/?api=1&query=Havana+Grill+412+N+Clark+St+Chicago&query_place_id=ChIJDcSPcLEsDogRPBm6rx13VtY",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Havana+Grill+412+N+Clark+St+Chicago&query_place_id=ChIJDcSPcLEsDogRPBm6rx13VtY"
   }
 ]

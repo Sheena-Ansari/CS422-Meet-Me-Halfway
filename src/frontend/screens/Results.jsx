@@ -102,13 +102,19 @@ export default function Results() {
         </div>
       )}
 
-      <button
-        className="btn bottom-btn"
-        disabled={group.shortlist.length !== 2}
-        onClick={() => nav(`/g/${code}/compare`)}
-      >
-        Compare ({group.shortlist.length}/2)
-      </button>
+      {/* Stays at the bottom of the screen while scrolling */}
+      <div className="sticky-footer">
+        {group.shortlist.length < 2 && (
+          <small>Tap ♡ on 2 places to compare them</small>
+        )}
+        <button
+          className="btn"
+          disabled={group.shortlist.length !== 2}
+          onClick={() => nav(`/g/${code}/compare`)}
+        >
+          Compare ({group.shortlist.length}/2)
+        </button>
+      </div>
     </>
   )
 }

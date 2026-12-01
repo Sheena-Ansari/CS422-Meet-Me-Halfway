@@ -618,3 +618,41 @@ progress {
 .pick-photo img { width: 100%; height: 100%; object-fit: cover; }
 .pick-count { font-weight: 700; color: var(--navy); margin-top: 4px; }
 .pick-mine { color: var(--teal); font-size: 12px; font-weight: 600; }
+
+/* Real photos (Google Places) + photographer credit */
+.photo-box { position: relative; overflow: hidden; }
+.photo-credit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  max-width: 100%;
+  padding: 1px 5px;
+  font-size: 9px;
+  line-height: 1.4;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.55);
+  border-top-left-radius: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+}
+
+/* Per-day hours on the Details screen */
+.hours-list { display: grid; gap: 2px; font-size: 14px; }
+.hours-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #eef2f3; }
+.hours-row.today { font-weight: 700; }
+
+/* Compare button pinned to the bottom of the Results screen */
+.sticky-footer {
+  position: sticky;
+  bottom: 0;
+  margin: 24px -20px -36px;
+  padding: 14px 20px 18px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.85), #fff 30%);
+  box-shadow: 0 -6px 16px #102a3c12;
+  text-align: center;
+  z-index: 5;
+}
+.sticky-footer small { display: block; margin-bottom: 8px; }
+.sticky-footer .btn { margin: 0; }

@@ -1,8 +1,10 @@
 // Fixed lists shared by frontend and backend. Change them here only.
 
 export const CUISINES = [
-    'American', 'Burgers', 'Mediterranean', 'Middle Eastern', 'Mexican', 'Italian',
-    'Pizza', 'Chinese', 'Thai', 'Indian', 'Japanese', 'Cafe',
+    'American', 'BBQ', 'Bakery & Dessert', 'Breakfast & Brunch', 'Burgers', 'Cafe',
+    'Caribbean', 'Chinese', 'Greek', 'Indian', 'Italian', 'Japanese', 'Korean',
+    'Latin American', 'Mediterranean', 'Mexican', 'Middle Eastern', 'Pizza',
+    'Sandwiches', 'Seafood', 'Soul Food', 'Taiwanese', 'Thai', 'Vietnamese',
   ]
   
   export const DIETARY = ['Halal', 'Vegetarian', 'Vegan']

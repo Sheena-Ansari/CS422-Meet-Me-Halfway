@@ -6,6 +6,7 @@
 
 import { useState } from 'react'
 import Header from '../components/Header'
+import RestaurantPhoto from '../components/RestaurantPhoto'
 import MemberAvatar from '../components/MemberAvatar'
 import { PageState } from '../components/PageState'
 import { useGroup } from '../../backend/useGroup'
@@ -58,13 +59,7 @@ export default function Vote() {
 
       {r && (
         <>
-          <div className="hero-photo">
-            {r.photo ? (
-              <img src={r.photo} alt={r.name} />
-            ) : (
-              '🍽️'
-            )}
-          </div>
+          <RestaurantPhoto restaurant={r} className="hero-photo" width={800} />
 
           <h1>{r.name}</h1>
           <p className="muted">
